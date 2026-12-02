@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d5c6e">
+<meta name="description" content="Interactive Cambridge English B1 Preliminary for Schools (2020+ format) exam hub: reading speed lab, writing E1–E6 scanner, listening studio, speaking visual rounds, PDF & Drive reader, verified resources.">
+<title>B1 Preliminary Hub — Exam Trainer</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./assets/icons/icon-64.png">
+<link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="app">
+  <img src="./assets/icons/icon-64.png" alt="B1 Hub logo" class="logo">
+  <h1>B1 Preliminary Hub<small>Cambridge English · for Schools · mobile &amp; PC</small></h1>
+  <span class="badge-2020">2020+ FORMAT</span>
+</header>
+
+<nav class="tabs" id="mainTabs" aria-label="App sections">
+  <button data-tab="home" class="active"><span class="ico">🏠</span>Home</button>
+  <button data-tab="reading"><span class="ico">📖</span>Reading</button>
+  <button data-tab="writing"><span class="ico">✍️</span>Writing</button>
+  <button data-tab="listening"><span class="ico">🎧</span>Listening</button>
+  <button data-tab="speaking"><span class="ico">🗣️</span>Speaking</button>
+  <button data-tab="vault"><span class="ico">🗄️</span>Vault</button>
+</nav>
+
+<main>
+
+<!-- ============ TAB 1: HOME ============ -->
+<section class="view active" id="view-home" aria-label="Home dashboard">
+  <div class="card">
+    <h2>Your 2020+ exam blueprint</h2>
+    <p class="muted">Four separate papers · each worth 25% · Cambridge English Scale 140–159 = pass at B1.</p>
+    <div id="blueprintCards"></div>
+  </div>
+
+  <div class="card">
+    <h2>🎯 Reading speed: 90 min → 45 min</h2>
+    <p class="muted">Your baseline: a full Reading paper took <b>~90 minutes</b>. Target: <b>45:00</b> with checkpoints at 04 / 11 / 19 / 25 / 31 / 39 minutes.</p>
+    <div class="progressbar"><div class="fill" id="speedFill" style="width:0%"></div></div>
+    <p id="speedSummary" class="muted">No timed Reading sessions logged yet — start one in the Reading Lab.</p>
+    <div class="tablewrap"><table class="plain historytable" id="speedHistoryTable">
+      <thead><tr><th>Date</th><th>Test</th><th>Time</th><th>vs 45:00</th></tr></thead>
+      <tbody id="speedHistoryBody"></tbody>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h2>🏆 Score history</h2>
+    <div class="tablewrap"><table class="plain historytable" id="scoreHistoryTable">
+      <thead><tr><th>Date</th><th>Test</th><th>Paper</th><th>Score</th></tr></thead>
+      <tbody id="scoreHistoryBody"></tbody>
+    </table></div>
+    <p id="noScores" class="muted">No graded attempts yet. Grade an official test or a mock round to build your history.</p>
+    <div class="btnrow">
+      <button class="btn small secondary" id="btnExportProgress">⬇ Export progress (JSON)</button>
+      <label class="btn small secondary" style="position:relative;overflow:hidden">⬆ Import progress
+        <input type="file" id="fileImportProgress" accept="application/json" class="hidden">
+      </label>
+      <button class="btn small danger" id="btnClearProgress">Clear history</button>
+    </div>
+    <p class="tiny muted">Export/import syncs your Phone ⇄ PC: scores, reading times, writing drafts, Drive links and tally counts (the same JSON works in the Vault tab).</p>
+  </div>
+
+  <div class="card">
+    <h2>⚡ Quick start</h2>
+    <div class="btnrow">
+      <button class="btn" data-goto="reading">📖 45-min Reading sprint</button>
+      <button class="btn accent" data-goto="writing">✍️ Writing + E1–E6 scan</button>
+      <button class="btn secondary" data-goto="listening">🎧 Listening + keys</button>
+      <button class="btn secondary" data-goto="speaking">🗣️ Speaking rounds</button>
+      <button class="btn secondary" data-goto="vault">🗄️ Vault &amp; resources</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Your E1–E6 watch-list</h2>
+    <p class="muted">The six Sinhala-L1 error patterns built into this app's scanner, tallies and drills:</p>
+    <div id="e6SummaryHome"></div>
+  </div>
+</section>
+
+<!-- ============ TAB 2: READING LAB ============ -->
+<section class="view" id="view-reading" aria-label="Reading lab">
+  <div class="card">
+    <h2>⏱️ 45-Minute Reading Sprint Timer</h2>
+    <div class="timerbox" id="readingTimerBox">
+      <div class="time" id="readingTime">45:00</div>
+      <div class="label" id="readingPhase">Ready — start when you open the paper</div>
+    </div>
+    <div class="btnrow">
+      <button class="btn" id="btnReadStart">▶ Start</button>
+      <button class="btn secondary" id="btnReadPause">⏸ Pause</button>
+      <button class="btn secondary" id="btnReadReset">↺ Reset</button>
+    </div>
+    <ul class="checkpoint-list" id="readingCheckpoints"></ul>
+    <p class="tiny muted">Cumulative pace gates: Part 1 by 04:00 · Part 2 by 11:00 · Part 3 by 19:00 · Part 4 by 25:00 · Part 5 by 31:00 · Part 6 by 39:00 → 6 minutes to check answers. If a checkpoint turns red, you are behind — catch up by the next one.</p>
+  </div>
+
+  <div class="card">
+    <h2>Choose your training mode</h2>
+    <div class="filterrow" id="readingMode">
+      <button class="active" data-mode="grid">📋 Official tests — answer grid + auto-grade</button>
+      <button data-mode="mock">🧩 Interactive mock rounds (original)</button>
+    </div>
+    <div id="readingGridMode">
+      <h3>Official Cambridge papers — auto-graded /32</h3>
+      <p class="muted">Open the official paper (button opens Cambridge's site in a new tab — the ZIP contains Reading, Writing, Listening, Speaking and audio). Then fill this grid as you work, and grade against the official key. If the sprint timer is running, your finish time is logged to your speed tracker automatically.</p>
+      <label class="fld">Paper</label>
+      <select id="officialReadingTest"></select>
+      <div class="parttabs" id="readingGridParts"></div>
+      <div class="answer-grid" id="readingAnswerGrid"></div>
+      <div class="btnrow">
+        <button class="btn" id="btnGradeReading">✔ Grade Reading /32</button>
+        <button class="btn secondary" id="btnOpenReadingPaper">📄 Open official paper ↗</button>
+        <button class="btn secondary" id="btnClearReadingGrid">Clear grid</button>
+      </div>
+      <div id="readingGradeResult"></div>
+    </div>
+    <div id="readingMockMode" class="hidden">
+      <h3>Original interactive rounds — 2020 format</h3>
+      <p class="muted">Round 1 is a complete 32-question mock (all 6 parts). Rounds 2–6 are focused part drills. Everything is auto-graded with explanations for the E1–E6-targeted gaps.</p>
+      <div class="filterrow" id="mockRoundList"></div>
+      <div id="mockRoundArea"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🔗 Per-part Reading practice (live-verified)</h2>
+    <p class="muted">Free interactive trainers for every part — verified <span id="readVerifiedDate"></span>.</p>
+    <div id="readingExternalLinks"></div>
+  </div>
+</section>
+
+<!-- ============ TAB 3: WRITING STUDIO ============ -->
+<section class="view" id="view-writing" aria-label="Writing studio">
+  <div class="card">
+    <h2>⏱️ 45-Minute Writing Timer (22 + 23 split)</h2>
+    <div class="timerbox" id="writingTimerBox">
+      <div class="time" id="writingTime">45:00</div>
+      <div class="label" id="writingPhase">Part 1 Email — 22:00 · Part 2 Article/Story — 23:00</div>
+    </div>
+    <div class="btnrow">
+      <button class="btn" id="btnWriteStart">▶ Start</button>
+      <button class="btn secondary" id="btnWritePause">⏸ Pause</button>
+      <button class="btn secondary" id="btnWriteReset">↺ Reset</button>
+      <button class="btn accent" id="btnWriteSwitchPart">⇄ Switch to Part 2 now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✍️ Task</h2>
+    <div class="filterrow" id="writingTaskSel">
+      <button class="active" data-task="p1">Part 1 — Email (compulsory)</button>
+      <button data-task="p2a">Part 2 — Article</button>
+      <button data-task="p2b">Part 2 — Story</button>
+    </div>
+    <div id="writingTaskText"></div>
+    <div id="writingNotesChecklist"></div>
+  </div>
+
+  <div class="card">
+    <h2>📝 Editor</h2>
+    <div class="wordmeter">
+      <span class="wc" id="wordCount">0</span>
+      <div class="bar"><div class="fill" id="wordFill"></div></div>
+      <span class="tiny muted">85–115 words</span>
+    </div>
+    <textarea id="writingEditor" placeholder="Write your answer here… (draft is saved automatically on this device)"></textarea>
+    <div class="btnrow">
+      <button class="btn" id="btnScanWriting">🔍 Scan for E1–E6 errors</button>
+      <button class="btn secondary" id="btnWILaunch">🚀 Open Write &amp; Improve ↗</button>
+    </div>
+    <div id="scanResults"></div>
+  </div>
+
+  <div class="card">
+    <h2>✅ Examiner subscale checklist</h2>
+    <p class="muted">Cambridge marks Writing on 4 subscales (bands 0–5 each). Tick every box before you finish:</p>
+    <ul id="writingSubscales"></ul>
+    <h3>Official marking guides</h3>
+    <div class="btnrow">
+      <a class="btn small secondary" target="_blank" rel="noopener" href="https://www.cambridgeenglish.org/Images/652769-b1-preliminary-for-schools-writing-checklist-for-teachers.pdf">📄 Writing checklist (PDF) ↗</a>
+      <a class="btn small secondary" target="_blank" rel="noopener" href="https://www.cambridgeenglish.org/Images/231794-cambridge-english-assessing-writing-performance-at-level-b1.pdf">📄 Assessing Writing B1 (PDF) ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TAB 4: LISTENING STUDIO ============ -->
+<section class="view" id="view-listening" aria-label="Listening studio">
+  <div class="audio-dock" id="audioDock">
+    <h2 style="font-size:.95rem;margin:0 0 6px;color:var(--teal-dark)">🎧 Sticky audio player</h2>
+    <div class="pill-split">
+      <div class="half">
+        <label class="fld">Play an audio file from this device</label>
+        <label class="btn secondary" style="display:flex">🎵 Choose MP3 / audio file
+          <input type="file" id="audioFileInput" accept="audio/*" class="hidden">
+        </label>
+      </div>
+      <div class="half">
+        <label class="fld">…or paste an audio URL</label>
+        <input type="url" id="audioUrlInput" placeholder="https://… .mp3">
+      </div>
+    </div>
+    <p class="tiny muted" id="audioNowPlaying">No audio loaded. Download the official ZIP once (Vault tab → Cambridge core), extract the MP3, and play it here — the player stays pinned while you scroll the questions.</p>
+    <audio id="listeningAudio" controls preload="metadata"></audio>
+    <div class="btnrow">
+      <button class="btn small secondary" id="btnAudioMinus10">⏪ 10s</button>
+      <button class="btn small secondary" id="btnAudioPlus10">⏩ 10s</button>
+      <button class="btn small secondary" id="btnAudioRestart">↺ From start</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>⏱️ Exam timing (~30 min audio + 6 min transfer)</h2>
+    <div class="pill-split">
+      <div class="half">
+        <div class="timerbox" id="listeningTimerBox">
+          <div class="time" id="listeningTime">30:00</div>
+          <div class="label">Listening paper timer</div>
+        </div>
+        <div class="btnrow">
+          <button class="btn" id="btnListenStart">▶ Start</button>
+          <button class="btn secondary" id="btnListenReset">↺ Reset</button>
+        </div>
+      </div>
+      <div class="half">
+        <div class="timerbox done hidden" id="transferTimerBox">
+          <div class="time" id="transferTime">06:00</div>
+          <div class="label">Answer-transfer timer</div>
+        </div>
+        <div class="btnrow">
+          <button class="btn accent" id="btnTransferStart">▶ Start 6-min transfer</button>
+        </div>
+      </div>
+    </div>
+    <p class="tiny muted">When the 30:00 paper timer ends you'll be offered the official 6-minute transfer break. Audio for each part is played TWICE in the real exam.</p>
+  </div>
+
+  <div class="card">
+    <h2>📋 Answer sheet — auto-graded /25 (answers persist across part switches)</h2>
+    <label class="fld">Official test</label>
+    <select id="officialListeningTest"></select>
+    <div class="parttabs" id="listeningPartTabs"></div>
+    <div id="listeningAnswerArea"></div>
+    <div class="btnrow">
+      <button class="btn" id="btnGradeListening">✔ Grade Listening /25</button>
+      <button class="btn secondary" id="btnClearListeningSheet">Clear sheet</button>
+    </div>
+    <div id="listeningGradeResult"></div>
+    <p class="tiny muted">Part 3 gap-fill marking follows Cambridge's official rule: answers inside the word limit, with accepted misspellings (e.g. <i>busines / bussines</i> for <i>business</i>).</p>
+  </div>
+
+  <div class="card">
+    <h2>🔗 Part-by-part Listening launcher (live-verified)</h2>
+    <div class="filterrow" id="listeningLauncherParts">
+      <button class="active" data-lp="p1">Part 1</button>
+      <button data-lp="p2">Part 2</button>
+      <button data-lp="p3">Part 3 Gap-fill</button>
+      <button data-lp="p4">Part 4</button>
+      <button data-lp="full">Full tests</button>
+    </div>
+    <div id="listeningLauncherArea"></div>
+  </div>
+</section>
+
+<!-- ============ TAB 5: SPEAKING STUDIO ============ -->
+<section class="view" id="view-speaking" aria-label="Speaking studio">
+  <div class="card">
+    <h2>🗂️ 8 practice rounds (original visuals)</h2>
+    <div class="speaking-round-nav" id="speakingRoundNav"></div>
+    <p class="tiny muted">Each round = a Part 2 photo scene + a Part 3 mind-map + Part 4 follow-up questions, in the official format.</p>
+  </div>
+
+  <div class="card" id="speakingRoundCard">
+    <h2 id="speakingRoundTitle"></h2>
+
+    <h3>Part 2 — Individual long turn (about 1 minute)</h3>
+    <div class="scriptbox" id="part2Script"></div>
+    <div class="visualframe"><img id="part2Photo" src="" alt="Part 2 photograph prompt"></div>
+    <div class="btnrow">
+      <button class="btn" id="btnPart2Timer">▶ Start 1:00 turn</button>
+      <span class="chip" id="part2Countdown" style="font-variant-numeric:tabular-nums">01:00</span>
+    </div>
+    <p class="tiny muted">Official back-up prompts if you stop early:</p>
+    <div class="btnrow" id="backupPrompts"></div>
+    <div class="banner info hidden" id="part2Structure"></div>
+
+    <h3>Part 3 — Collaborative discussion (2–3 minutes)</h3>
+    <div class="scriptbox" id="part3Script"></div>
+    <div class="visualframe"><img id="part3Visual" src="" alt="Part 3 mind-map prompt"></div>
+    <div class="btnrow">
+      <button class="btn" id="btnPart3Timer">▶ Start 2:30 discussion</button>
+      <span class="chip" id="part3Countdown" style="font-variant-numeric:tabular-nums">02:30</span>
+    </div>
+
+    <h3>Part 4 — Extended discussion (3 minutes)</h3>
+    <div class="scriptbox" id="part4Script"></div>
+    <div class="btnrow">
+      <button class="btn" id="btnPart4Timer">▶ Start 3:00 discussion</button>
+      <span class="chip" id="part4Countdown" style="font-variant-numeric:tabular-nums">03:00</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎤 Voice recorder (mobile-safe)</h2>
+    <div class="btnrow">
+      <button class="btn" id="btnRecStart">● Record</button>
+      <button class="btn secondary" id="btnRecStop">■ Stop</button>
+      <button class="btn accent" id="btnRecPlay">▶ Play back</button>
+      <a class="btn secondary hidden" id="btnRecDownload" download="my-speaking-turn.webm">⬇ Save recording</a>
+    </div>
+    <p class="tiny muted" id="recStatus">Nothing recorded yet. Recording stays on your device only.</p>
+  </div>
+
+  <div class="card">
+    <h2>🧮 E1–E6 self-tally (tap each time you hear yourself make the error)</h2>
+    <div class="tally" id="e6Tally"></div>
+    <div class="btnrow"><button class="btn small secondary" id="btnTallyReset">Reset tally</button></div>
+    <p class="tiny muted" id="tallyTop"></p>
+  </div>
+
+  <div class="card">
+    <h2>🎬 Official Cambridge speaking test videos + examiner comments</h2>
+    <div id="officialVideoArea"></div>
+    <h3>Official assessment guides</h3>
+    <div class="btnrow">
+      <a class="btn small secondary" target="_blank" rel="noopener" href="https://www.cambridgeenglish.org/Images/735390-b1-preliminary-teacher-guide-assessing-speaking.pdf">📄 Assessing Speaking (PDF) ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TAB 6: VAULT ============ -->
+<section class="view" id="view-vault" aria-label="Vault: PDFs, Drive reader, resources">
+  <div class="card">
+    <h2>📄 Zero-download inline PDF reader</h2>
+    <p class="muted">Tap a library PDF below to read it <b>inside this page</b> (PDF.js renders it in a modal — nothing downloads unless you ask it to). You can also open any PDF saved on this device, or any file in your Google Drive, the same way.</p>
+    <div class="btnrow">
+      <label class="btn secondary" style="display:flex">📂 Open a PDF from this device
+        <input type="file" id="pdfLocalInput" accept="application/pdf" class="hidden">
+      </label>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📚 PDF library (official Cambridge, live-verified)</h2>
+    <div class="filterrow" id="vaultFilter"></div>
+    <div id="vaultLibrary"></div>
+  </div>
+
+  <div class="card">
+    <h2>☁️ My Drive Vault — Google Drive inline reader</h2>
+    <p class="muted">Paste any Google Drive link (<span class="kbd">drive.google.com/file/d/…/view</span> or <span class="kbd">open?id=…</span>). The file ID is extracted automatically and the file opens inline in the app (via Google's preview) — no download. Saved links stay on your device and sync via JSON export.</p>
+    <label class="fld">Paste a Google Drive URL</label>
+    <input type="url" id="driveUrlInput" placeholder="https://drive.google.com/file/d/FILE_ID/view">
+    <label class="fld">Title</label>
+    <input type="text" id="driveTitleInput" placeholder="e.g. Simply B1 — Test 3 audio script">
+    <label class="fld">Category</label>
+    <select id="driveCategoryInput">
+      <option>Reading</option><option>Listening</option><option>Writing</option>
+      <option>Speaking</option><option>Book</option><option>Report</option>
+    </select>
+    <div class="btnrow"><button class="btn" id="btnDriveAdd">➕ Add &amp; open</button></div>
+    <div class="drivelist" id="driveList"></div>
+    <div class="btnrow">
+      <button class="btn small secondary" id="btnDriveExport">⬇ Export Drive links (JSON)</button>
+      <label class="btn small secondary" style="position:relative;overflow:hidden">⬆ Import Drive links
+        <input type="file" id="fileDriveImport" accept="application/json" class="hidden">
+      </label>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🌐 Books, Global ELT &amp; resource hub</h2>
+    <p class="muted">All cards are live-verified (<span id="vaultVerifiedDate"></span>) or clearly marked <i>browser-only</i> (sites that block automated checks but work in your normal browser). This public repo does not link pirated copies — publishers' own free audio and legal routes only.</p>
+    <div class="filterrow" id="resFilter"></div>
+    <div id="resList"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="app">
+  B1 Preliminary Hub · original open training app for the Cambridge English B1 Preliminary for Schools 2020+ format.<br>
+  Cambridge English sample materials, handbooks and videos are linked to their official pages; all mock questions, visuals and code here are original.
+</footer>
+
+<!-- ============ SHARED MODALS ============ -->
+<div class="modal" id="pdfModal" role="dialog" aria-modal="true" aria-label="Inline PDF viewer">
+  <div class="mhead">
+    <span class="mtitle" id="pdfModalTitle">PDF viewer</span>
+    <button class="btn small secondary" id="pdfClose">✕ Close</button>
+  </div>
+  <div class="mbody">
+    <div class="pdf-controls">
+      <button class="btn small secondary" id="pdfPrev">◀</button>
+      <button class="btn small secondary" id="pdfNext">▶</button>
+      <span class="pageno"><input type="number" id="pdfPageInput" min="1" value="1"> / <span id="pdfPageTotal">?</span></span>
+      <button class="btn small secondary" id="pdfZoomOut">−</button>
+      <span class="pageno" id="pdfZoomLabel">100%</span>
+      <button class="btn small secondary" id="pdfZoomFit">↔ Fit width</button>
+      <button class="btn small secondary" id="pdfZoomIn">+</button>
+      <a class="btn small accent" id="pdfDownload" download>⬇ Download</a>
+    </div>
+    <canvas id="pdfCanvas"></canvas>
+    <div id="pdfFallback" class="hidden" style="color:#fff;padding:18px"></div>
+  </div>
+</div>
+
+<div class="modal" id="driveModal" role="dialog" aria-modal="true" aria-label="Google Drive inline reader">
+  <div class="mhead">
+    <span class="mtitle" id="driveModalTitle">Drive viewer</span>
+    <button class="btn small secondary" id="driveClose">✕ Close</button>
+  </div>
+  <div class="mbody"><iframe id="driveFrame" title="Google Drive preview" allow="autoplay"></iframe></div>
+</div>
+
+<!-- Scripts (classic scripts, one namespace) -->
+<script src="./js/scanner.js"></script>
+<script src="./js/timer.js"></script>
+<script src="./js/app.js"></script>
+<script src="./js/reading.js"></script>
+<script src="./js/writing.js"></script>
+<script src="./js/listening.js"></script>
+<script src="./js/speaking.js"></script>
+<script src="./js/vault.js"></script>
+</body>
+</html>
