@@ -1,0 +1,16 @@
+{
+  "app": "b1-preliminary-hub",
+  "note": "Starter file for My Drive Vault. The app's saved links live in your browser's localStorage (and in the JSON you export). Paste any drive.google.com link in the Vault tab to add it — this file documents the format.",
+  "linkFormat": {
+    "id": "Google Drive FILE_ID (25+ chars, extracted automatically from any Drive URL)",
+    "title": "your label",
+    "category": "one of: Reading | Listening | Writing | Speaking | Book | Report",
+    "added": "YYYY-MM-DD"
+  },
+  "exampleUrlPatterns": [
+    "https://drive.google.com/file/d/FILE_ID/view",
+    "https://drive.google.com/open?id=FILE_ID",
+    "https://drive.google.com/uc?id=FILE_ID"
+  ],
+  "links": []
+}

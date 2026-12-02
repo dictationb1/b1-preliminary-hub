@@ -1,0 +1,1065 @@
+{
+ "rounds": [
+  {
+   "id": "r1",
+   "title": "Full Mock Reading Test A",
+   "subtitle": "All 6 parts · 32 questions · run it with the 45-minute checkpoint timer",
+   "badge": "FULL TEST · 32 Q",
+   "isFull": true,
+   "parts": [
+    {
+     "part": 1,
+     "type": "mcq3",
+     "instructions": "For each question, choose the correct answer (A, B or C).",
+     "items": [
+      {
+       "q": 1,
+       "sign": "LIBRARY — Study room bookings can be made online up to 7 days in advance. After 6 p.m. this room becomes a silent zone.",
+       "options": [
+        "You must book the study room on the day you use it.",
+        "You can reserve the study room before you go.",
+        "Talking is not allowed in the study room at any time."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 2,
+       "sign": "SWIMMING POOL — Lockers are for daily use only. Anything left overnight will be removed and kept at reception for 14 days.",
+       "options": [
+        "Items left in lockers overnight are thrown away.",
+        "You can keep your things in a locker all week.",
+        "Belongings left after closing are stored at reception for two weeks."
+       ],
+       "answer": 2
+      },
+      {
+       "q": 3,
+       "sign": "Hi Sam, I've fixed your bike — new tyres and brakes. Collect it any time before 6, but call first so I know you're coming. — Rick",
+       "options": [
+        "Sam should phone Rick before picking up the bike.",
+        "Rick will deliver the bike after 6 o'clock.",
+        "The bike is not ready yet."
+       ],
+       "answer": 0
+      },
+      {
+       "q": 4,
+       "sign": "SCHOOL CANTEEN — From Monday, hot meals will be served from 12.15 (not 12.00) because of the new shorter morning lessons.",
+       "options": [
+        "The canteen will stop serving hot meals.",
+        "Hot lunch will start 15 minutes later than before.",
+        "Morning lessons will become longer."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 5,
+       "sign": "To all students in Room 12 — Please return your art folders to the cupboard by Friday. Anything left out will be moved to storage.",
+       "options": [
+        "Students must put their folders away before the weekend.",
+        "The folders will be thrown away on Friday.",
+        "Art classes move to a new room on Friday."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "type": "match",
+     "instructions": "Five teenagers want to join a weekend club. On the right there are 8 club descriptions (A–H). Decide which club each person should join.",
+     "people": [
+      {
+       "name": "Dan",
+       "desc": "I love being outside and watching animals, but I've hurt my leg, so I can't do anything active at the moment. I'd also like to learn something my school doesn't teach."
+      },
+      {
+       "name": "Marta",
+       "desc": "I want to make things with my hands, and I prefer small groups — big classes make me nervous. Mornings are best for me."
+      },
+      {
+       "name": "Jonas",
+       "desc": "I'm training for a swimming competition, so I need a sport that keeps my whole body fit. I'm a strong swimmer."
+      },
+      {
+       "name": "Aisha",
+       "desc": "I'd like to help other people, and I want to learn a practical skill I can use in the future — maybe something with tools."
+      },
+      {
+       "name": "Leo",
+       "desc": "I enjoy performing, but I get nervous about auditions. I'd like to be in a show with my friends without being tested first."
+      }
+     ],
+     "texts": [
+      {
+       "label": "A",
+       "text": "ADVENTURE CLIMBING CLUB — Every Saturday, three-hour climbing sessions at the indoor wall. Great for building strength and confidence. No experience needed; we provide all equipment."
+      },
+      {
+       "label": "B",
+       "text": "CITY PHOTOGRAPHY GROUP — Sunday-morning walks around the old town. We walk slowly, stop often, and learn to take great photos of buildings and street life. Bring any camera, even a phone."
+      },
+      {
+       "label": "C",
+       "text": "RIVER ROWING TEAM — Train twice a week on the river. Rowing is a fantastic full-body workout. You must be able to swim 50 metres."
+      },
+      {
+       "label": "D",
+       "text": "CHESS & GAMES CAFÉ — Drop in any Saturday afternoon. Play board games and chess with people of all ages. Free juice and biscuits!"
+      },
+      {
+       "label": "E",
+       "text": "WILDLIFE WATCH CLUB — Monthly Saturday trips to local nature parks. We spend most of the time sitting quietly at viewing points, recording birds and animals. Binoculars provided."
+      },
+      {
+       "label": "F",
+       "text": "YOUTH THEATRE WORKSHOP — Wednesday evenings: acting, singing and stage design. Everyone gets a part in the summer show. No auditions."
+      },
+      {
+       "label": "G",
+       "text": "POTTERY STUDIO FOR BEGINNERS — Saturday-morning classes in a real artist's studio. Learn to make cups, bowls and plates on the wheel. Small groups — book early."
+      },
+      {
+       "label": "H",
+       "text": "VOLUNTEER BIKE REPAIR — Help us fix donated bikes for charity every Sunday. Learn repair skills from professional mechanics. Tools and snacks included."
+      }
+     ],
+     "items": [
+      {
+       "q": 6,
+       "person": "Dan",
+       "answer": "E"
+      },
+      {
+       "q": 7,
+       "person": "Marta",
+       "answer": "G"
+      },
+      {
+       "q": 8,
+       "person": "Jonas",
+       "answer": "C"
+      },
+      {
+       "q": 9,
+       "person": "Aisha",
+       "answer": "H"
+      },
+      {
+       "q": 10,
+       "person": "Leo",
+       "answer": "F"
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "type": "mcq4",
+     "instructions": "Read the text and for each question choose the correct answer (A, B, C or D).",
+     "title": "The Floating Library",
+     "text": [
+      "Every month, a small white boat called the Krisna leaves the harbour of a coastal town, carrying not fish or tourists, but books. On board are more than two thousand of them, packed in waterproof boxes. The boat is a floating library, and its passengers are children from twelve small island villages that have no libraries, no bookshops and, in some cases, no electricity.",
+      "The project started five years ago when a retired teacher, Kumari Silva, noticed that island children were falling behind in reading. 'Their schools are good,' she says, 'but a school without books is like a kitchen without food.' She sold her car, bought an old fishing boat and filled it with donated books. Today, three staff and a team of volunteers run the service, helped by money from local businesses.",
+      "The boat visits each village twice a month, arriving early in the morning. Children can borrow up to three books and keep them until the next visit. Story-telling sessions happen on the beach, and older students get help with exam revision. For many families, the floating library is the only source of free reading material.",
+      "Not everything is easy. The sea can be rough, and trips are cancelled in bad weather. Some books come back damaged by salt water and sand. But the results speak for themselves: teachers report that reading levels on the islands have risen by almost a third since the library began. One ten-year-old borrower, Rashmi, has read every adventure story on board. 'I'm waiting for the boat to bring new ones,' she laughs.",
+      "The team now dreams of a second boat, this time with solar panels and tablets. 'Books first, screens second,' says Kumari with a smile."
+     ],
+     "items": [
+      {
+       "q": 11,
+       "stem": "What is unusual about the Krisna?",
+       "options": [
+        "It carries more passengers than fish.",
+        "It is a library that travels by sea.",
+        "It sells books to island families.",
+        "It was built by a retired teacher."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 12,
+       "stem": "Why did Kumari Silva start the project?",
+       "options": [
+        "She wanted to sell her car.",
+        "The schools refused to buy books.",
+        "She saw that island children's reading was getting worse.",
+        "Local businesses asked her to help."
+       ],
+       "answer": 2
+      },
+      {
+       "q": 13,
+       "stem": "What can children do during a library visit?",
+       "options": [
+        "Borrow three books at a time.",
+        "Keep books for a whole term.",
+        "Buy cheap revision guides.",
+        "Take story-telling classes on the boat."
+       ],
+       "answer": 0
+      },
+      {
+       "q": 14,
+       "stem": "The phrase 'the results speak for themselves' suggests that",
+       "options": [
+        "the students have become excellent sailors.",
+        "there is clear evidence of improvement.",
+        "the teachers enjoy reporting their results.",
+        "reading levels are still too low."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 15,
+       "stem": "What does Kumari mean by 'Books first, screens second'?",
+       "options": [
+        "Tablets will replace books in the future.",
+        "Books matter more than technology.",
+        "The second boat will have no screens.",
+        "Screens are bad for children."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "type": "gapped",
+     "instructions": "Five sentences have been removed from the story. Choose from the sentences (A–H) the one which fits each gap (16–20). There are THREE extra sentences you do not need.",
+     "title": "A birthday surprise",
+     "paras": [
+      "My little sister Thara had been unhappy for weeks. She had invited all her classmates to her twelfth-birthday party, but nobody had replied. {{16}} She spent most evenings in her room, and stopped talking about the party.",
+      "I decided something had to be done. I took her phone, found her classmates' numbers, and sent a message pretending to be Thara. {{17}} Then I hid the phone quickly before she noticed.",
+      "On the morning of the party, Thara refused to get out of bed. 'Nobody's coming,' she said. 'It'll be the worst birthday ever.' {{18}} While she was reading it, we heard the doorbell. When Thara opened the door, ten shouting classmates were standing on the doorstep with balloons and a huge cake.",
+      "{{19}} It had been made secretly at our aunt's house, so Thara had never seen it, and it carried twelve burning candles. By the evening, the garden was full of music and laughing, and Thara had not stopped smiling once.",
+      "Later, she showed me the message on her phone. 'Did you write this?' she asked. {{20}} She hugged me for a long time — and she has never asked me to plan anything since."
+     ],
+     "sentences": [
+      {
+       "label": "A",
+       "text": "I wrote that the party was still on and asked everyone to answer quickly."
+      },
+      {
+       "label": "B",
+       "text": "I said no, but my face was red, so she knew the truth immediately."
+      },
+      {
+       "label": "C",
+       "text": "She was sure her message had gone to the wrong address."
+      },
+      {
+       "label": "D",
+       "text": "It was the best party our street had ever seen."
+      },
+      {
+       "label": "E",
+       "text": "I told her a letter had come for her and gave her an envelope with all the replies inside."
+      },
+      {
+       "label": "F",
+       "text": "Their answers arrived within an hour, and every single person said they would love to come."
+      },
+      {
+       "label": "G",
+       "text": "I said that birthdays were not important and she should forget about it."
+      },
+      {
+       "label": "H",
+       "text": "Mum and I had planned everything a week before."
+      }
+     ],
+     "items": [
+      {
+       "q": 16,
+       "answer": "C"
+      },
+      {
+       "q": 17,
+       "answer": "A"
+      },
+      {
+       "q": 18,
+       "answer": "E"
+      },
+      {
+       "q": 19,
+       "answer": "H"
+      },
+      {
+       "q": 20,
+       "answer": "B"
+      }
+     ]
+    },
+    {
+     "part": 5,
+     "type": "mcqcloze",
+     "instructions": "Choose the correct word (A, B, C or D) for each space (21–26).",
+     "title": "The school bike rack",
+     "paras": [
+      "Last year, our school started a bicycle-borrowing scheme. Students can {{21}} a bike from a rack next to the main gate and use it {{22}} a whole day. The idea became popular very {{23}}: within a month, more than a hundred students had signed {{24}}.",
+      "The bikes are old, but they have been repaired {{25}} free by a local bike shop, and each one has a number. Students have to bring their bike back {{26}} 4.30 p.m., when the rack is locked, or they lose the right to borrow one again."
+     ],
+     "items": [
+      {
+       "q": 21,
+       "options": [
+        "take",
+        "hire",
+        "rent",
+        "borrow"
+       ],
+       "answer": 3
+      },
+      {
+       "q": 22,
+       "options": [
+        "during",
+        "for",
+        "along",
+        "while"
+       ],
+       "answer": 1
+      },
+      {
+       "q": 23,
+       "options": [
+        "hardly",
+        "fastly",
+        "quickly",
+        "nearly"
+       ],
+       "answer": 2
+      },
+      {
+       "q": 24,
+       "options": [
+        "in",
+        "up",
+        "on",
+        "out"
+       ],
+       "answer": 1
+      },
+      {
+       "q": 25,
+       "options": [
+        "for",
+        "with",
+        "in",
+        "as"
+       ],
+       "answer": 0
+      },
+      {
+       "q": 26,
+       "options": [
+        "until",
+        "since",
+        "by",
+        "during"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "part": 6,
+     "type": "opencloze",
+     "instructions": "Write ONE word for each space (27–32). Gaps 28 and 32 train your E1/E2 watch-list: there + BE, and a missing auxiliary.",
+     "title": "The class garden",
+     "paras": [
+      "Our class has {{27}} own vegetable garden behind the science block. There {{28}} twelve small plots, one for each group of students.",
+      "We started the garden two years {{29}}, when our biology teacher suggested {{30}}.",
+      "At the moment, we are growing tomatoes, beans and carrots, {{31}} the tomatoes are the most successful. Everything {{32}} watered twice a week by the watering team."
+     ],
+     "items": [
+      {
+       "q": 27,
+       "accept": [
+        "its"
+       ],
+       "note": "its = possessive of 'class' (it's = it is — E6 family trap)"
+      },
+      {
+       "q": 28,
+       "accept": [
+        "are"
+       ],
+       "note": "E1: existence with a plural subject = there ARE"
+      },
+      {
+       "q": 29,
+       "accept": [
+        "ago"
+       ],
+       "note": "finished time before now → two years AGO"
+      },
+      {
+       "q": 30,
+       "accept": [
+        "it"
+       ],
+       "note": "suggested IT = the idea of the garden"
+      },
+      {
+       "q": 31,
+       "accept": [
+        "but"
+       ],
+       "note": "contrast: tomatoes are the most successful"
+      },
+      {
+       "q": 32,
+       "accept": [
+        "is"
+       ],
+       "note": "E2: passive needs its helper — everything IS watered"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "title": "Signs & Notices Blitz",
+   "subtitle": "Part 1 style · 8 rapid questions · perfect for the first 5 minutes of Reading",
+   "badge": "DRILL · P1 · 8 Q",
+   "isFull": false,
+   "parts": [
+    {
+     "part": 1,
+     "type": "mcq3",
+     "instructions": "For each question, choose the correct answer (A, B or C).",
+     "items": [
+      {
+       "q": 1,
+       "sign": "GYM NOTICE — Please wipe machines after use. Towels are available at reception.",
+       "options": [
+        "You must bring your own towel.",
+        "Ask at reception if you need a towel.",
+        "The machines are cleaned by staff."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 2,
+       "sign": "BUS STOP — This service accepts contactless payment only after 8 p.m.",
+       "options": [
+        "You can only pay by card in the evening.",
+        "Cash is never accepted on this bus.",
+        "Contactless cards are free after 8 p.m."
+       ],
+       "answer": 0
+      },
+      {
+       "q": 3,
+       "sign": "CAFÉ — Table service finishes at 2 p.m. After that, please order at the counter.",
+       "options": [
+        "The café closes at 2 p.m.",
+        "Staff will bring your food after 2 p.m.",
+        "You must go to the counter for orders after 2 p.m."
+       ],
+       "answer": 2
+      },
+      {
+       "q": 4,
+       "sign": "HOSPITAL VISITING — Ward 4 is closed to visitors today. Please use the main entrance for all other wards.",
+       "options": [
+        "You cannot visit Ward 4 today.",
+        "The hospital is closed today.",
+        "All visitors must enter through Ward 4."
+       ],
+       "answer": 0
+      },
+      {
+       "q": 5,
+       "sign": "SCHOOL TRIP — Money and permission forms must reach Ms Roberts by Wednesday at the latest.",
+       "options": [
+        "Forms arriving on Thursday are too late.",
+        "Ms Roberts will collect the forms on Wednesday.",
+        "The trip costs extra after Wednesday."
+       ],
+       "answer": 0
+      },
+      {
+       "q": 6,
+       "sign": "LIBRARY — Computers can be booked for one hour. Ask staff if you need longer for exam work.",
+       "options": [
+        "Computer use is always limited to one hour.",
+        "Longer sessions may be possible with staff permission.",
+        "Exams take place in the library."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 7,
+       "sign": "FOUND — A phone on bus 42? Hand it in at the station office, not to the driver.",
+       "options": [
+        "Drivers keep lost phones.",
+        "Lost phones should be handed in at the office.",
+        "The office is on bus 42."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 8,
+       "sign": "PARKING — Space 12 is reserved for pharmacy customers. Maximum stay: 30 minutes.",
+       "options": [
+        "You can park in space 12 for an hour.",
+        "Anyone can park in space 12.",
+        "Only pharmacy customers may use space 12."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "title": "People & Texts Matching",
+   "subtitle": "Part 2 style · 6 people, 8 holiday texts · two distractors to eliminate",
+   "badge": "DRILL · P2 · 6 Q",
+   "isFull": false,
+   "parts": [
+    {
+     "part": 2,
+     "type": "match",
+     "instructions": "Six people are choosing a holiday. On the right there are 8 descriptions (A–H). Decide which holiday each person should choose.",
+     "people": [
+      {
+       "name": "Nina",
+       "desc": "I want a beach holiday with no nightlife at all — I need quiet to sleep! My budget is small, so a simple room is fine."
+      },
+      {
+       "name": "Tomas",
+       "desc": "I love history and museums. I can't drive, so I need everything within walking distance or a short bus ride."
+      },
+      {
+       "name": "Priya",
+       "desc": "I'd like to learn a water sport properly. I'm travelling alone, so I want a place where it's easy to meet people and where instructors are patient with beginners."
+      },
+      {
+       "name": "Kim",
+       "desc": "We're a family with two small children. We need an apartment with a kitchen, a safe pool, and a short transfer from the airport — long journeys are hard with a baby."
+      },
+      {
+       "name": "Owen",
+       "desc": "I enjoy long mountain walks and taking photographs of scenery. A comfortable mid-priced hotel with good breakfasts would be perfect."
+      },
+      {
+       "name": "Bella",
+       "desc": "I'm only free for three nights. I want a city full of shops, restaurants and live music, right on my doorstep, and I don't mind paying for a central address."
+      }
+     ],
+     "texts": [
+      {
+       "label": "A",
+       "text": "THE SHELL GUESTHOUSE — Ten quiet rooms fifty metres from a calm, family beach. No bar, no evening entertainment — just the sound of the waves. Prices from €25 a night."
+      },
+      {
+       "label": "B",
+       "text": "HISTORY CITY BREAK — Stay inside the old town walls: the castle, three museums and the Roman theatre are all a five-minute walk away, and the bus station is even closer."
+      },
+      {
+       "label": "C",
+       "text": "BLUE BAY SURF CAMP — Seven-day courses for complete beginners. Small groups, friendly instructors and shared beach houses — most guests travel alone, so you'll make friends fast."
+      },
+      {
+       "label": "D",
+       "text": "SUNRISE FAMILY APARTMENTS — Two-bedroom flats with full kitchens, a fenced pool with lifeguard, and a free airport shuttle (15 minutes). Cots provided on request."
+      },
+      {
+       "label": "E",
+       "text": "EAGLE VIEW HOT — Mountain-hotel comfort at mid-range prices: guided walks from the door, sunrise photo points, and a breakfast buffet famous for its homemade bread."
+      },
+      {
+       "label": "F",
+       "text": "CITY CENTRE LOFTS — Designer rooms above the main square. Shopping streets, thirty restaurants and three live-music clubs within 200 metres. Popular with weekend visitors."
+      },
+      {
+       "label": "G",
+       "text": "PALACE SPA RESORT — Five-star luxury: private beach, three pools, a famous chef and a full spa. The most expensive address on the coast — and it feels like it."
+      },
+      {
+       "label": "H",
+       "text": "GREEN FARM STAY — Sleep in a barn bedroom at a working farm; collect your own eggs and feed the animals. Great value for families who don't mind mud!"
+      }
+     ],
+     "items": [
+      {
+       "q": 1,
+       "person": "Nina",
+       "answer": "A"
+      },
+      {
+       "q": 2,
+       "person": "Tomas",
+       "answer": "B"
+      },
+      {
+       "q": 3,
+       "person": "Priya",
+       "answer": "C"
+      },
+      {
+       "q": 4,
+       "person": "Kim",
+       "answer": "D"
+      },
+      {
+       "q": 5,
+       "person": "Owen",
+       "answer": "E"
+      },
+      {
+       "q": 6,
+       "person": "Bella",
+       "answer": "F"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "title": "Gapped Text Trainer",
+   "subtitle": "Part 4 style · two passages · 10 gaps, 8 sentences each, three distractors per passage",
+   "badge": "DRILL · P4 · 10 Q",
+   "isFull": false,
+   "parts": [
+    {
+     "part": 4,
+     "type": "gapped",
+     "instructions": "Five sentences have been removed from the story. Choose from sentences (A–H) the one which fits each gap (1–5). THREE sentences are extra.",
+     "title": "The new baker",
+     "paras": [
+      "When Mr Ferreira's bakery closed after forty years, the whole street was sad. {{1}} It stayed empty for months, and people began to forget the smell of fresh bread in the mornings.",
+      "Then one day a van arrived, and a young woman began cleaning the old shop. {{2}} She refused to tell anyone what she was planning, which made the neighbours even more curious.",
+      "After three weeks of hard work, a simple sign appeared in the window: 'Amara's Bread — open Saturday'. {{3}} By seven o'clock, a line of forty people stretched down the street.",
+      "Amara made bread the slow way, with no machines. {{4}} The bread sold out in two hours every day that first week.",
+      "Some old customers complained that the queue was too long now. {{5}} She just smiled, got up earlier, and baked more loaves. Six months later, the street smells of fresh bread again."
+     ],
+     "sentences": [
+      {
+       "label": "A",
+       "text": "On Saturday morning she opened the door and the smell of warm bread poured out."
+      },
+      {
+       "label": "B",
+       "text": "But Amara did not raise her prices."
+      },
+      {
+       "label": "C",
+       "text": "The last loaf he sold went to the school next door, as a gift."
+      },
+      {
+       "label": "D",
+       "text": "She had worked in a big city bakery for five years to learn the trade."
+      },
+      {
+       "label": "E",
+       "text": "Everyone knew the bread would be expensive."
+      },
+      {
+       "label": "F",
+       "text": "Curious neighbours stopped to watch her carrying in ovens, tables and sacks of flour."
+      },
+      {
+       "label": "G",
+       "text": "She started work at three in the morning, shaping every loaf by hand."
+      },
+      {
+       "label": "H",
+       "text": "Nobody on the street had ever tasted bread before."
+      }
+     ],
+     "items": [
+      {
+       "q": 1,
+       "answer": "C"
+      },
+      {
+       "q": 2,
+       "answer": "F"
+      },
+      {
+       "q": 3,
+       "answer": "A"
+      },
+      {
+       "q": 4,
+       "answer": "G"
+      },
+      {
+       "q": 5,
+       "answer": "B"
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "type": "gapped",
+     "instructions": "Five sentences have been removed from the article. Choose from sentences (A–H) the one which fits each gap (6–10). THREE sentences are extra.",
+     "title": "The dog that catches the bus",
+     "paras": [
+      "Every weekday morning in a busy town, a black-and-white dog called Eclipse waits at a bus stop alone. {{6}} Drivers know her well, and regular passengers save her a seat.",
+      "It started by accident. One day, her owner Jeff was too slow buying coffee, and Eclipse jumped onto the bus without him. {{7}}",
+      "She got off at the correct stop — the one next to the dog park — and was waiting for Jeff there when he finally arrived, out of breath. {{8}} She has made the journey alone hundreds of times since.",
+      "The city's transport company first worried about safety rules. {{9}} Now Eclipse has her own photo on the company website, wearing a special 'bus dog' bandana.",
+      "Passengers say she makes the morning trip happier. {{10}} 'That dog has better manners than half the humans on this bus,' one regular told a reporter."
+     ],
+     "sentences": [
+      {
+       "label": "A",
+       "text": "But after checking the rules, they found nothing that banned polite dogs."
+      },
+      {
+       "label": "B",
+       "text": "When the doors open, she jumps in, sits down and watches the road calmly."
+      },
+      {
+       "label": "C",
+       "text": "He missed the bus and had to wait twenty minutes for the next one."
+      },
+      {
+       "label": "D",
+       "text": "She now refuses to travel with Jeff at all."
+      },
+      {
+       "label": "E",
+       "text": "But then officials watched the video and changed their minds."
+      },
+      {
+       "label": "F",
+       "text": "After that, she simply continued travelling by herself."
+      },
+      {
+       "label": "G",
+       "text": "The dog park is closed on Mondays."
+      },
+      {
+       "label": "H",
+       "text": "Small children often ask if they can stroke her."
+      }
+     ],
+     "items": [
+      {
+       "q": 6,
+       "answer": "B"
+      },
+      {
+       "q": 7,
+       "answer": "C"
+      },
+      {
+       "q": 8,
+       "answer": "F"
+      },
+      {
+       "q": 9,
+       "answer": "A"
+      },
+      {
+       "q": 10,
+       "answer": "H"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "title": "Cloze Power — MC + Open (E1–E6 targets)",
+   "subtitle": "Part 5 (6 Q) + Part 6 (6 Q) · every gap aims at a Sinhala-L1 watch-list pattern",
+   "badge": "DRILL · P5+P6 · 12 Q",
+   "isFull": false,
+   "parts": [
+    {
+     "part": 5,
+     "type": "mcqcloze",
+     "instructions": "Choose the correct word (A, B, C or D) for each space (1–6). Watch out: every wrong option is a word a Sinhala-L1 speaker often chooses by mistake.",
+     "title": "My cousin's food truck",
+     "paras": [
+      "My cousin Nuwan has {{1}} an unusual business: a food truck that sells only soups. He {{2}} working on it every day since March, and the truck is now famous in our town.",
+      "There {{3}} twelve soups on the menu, one for almost every vegetable you can think of. Nuwan is good {{4}} mixing unusual flavours — his carrot-and-ginger soup won a local prize last month.",
+      "The secret of his success? 'I listen {{5}} my customers,' he says. 'If somebody doesn't like a soup, I change it.' He also lets students {{6}} a free small cup on Fridays."
+     ],
+     "items": [
+      {
+       "q": 1,
+       "options": [
+        "started up",
+        "started out",
+        "taken up",
+        "got up"
+       ],
+       "answer": 0,
+       "note": "start up a business (E3 family: get/take are the traps)"
+      },
+      {
+       "q": 2,
+       "options": [
+        "has been",
+        "is being",
+        "was",
+        "being"
+       ],
+       "answer": 0,
+       "note": "E2: since March + continuous → HAS BEEN working"
+      },
+      {
+       "q": 3,
+       "options": [
+        "is",
+        "has",
+        "have",
+        "been"
+       ],
+       "answer": 0,
+       "note": "E1: there + plural (twelve soups) → there ARE"
+      },
+      {
+       "q": 4,
+       "options": [
+        "in",
+        "on",
+        "at",
+        "with"
+       ],
+       "answer": 2,
+       "note": "E4: good AT something"
+      },
+      {
+       "q": 5,
+       "options": [
+        "for",
+        "to",
+        "at",
+        "from"
+       ],
+       "answer": 1,
+       "note": "E4: listen TO somebody"
+      },
+      {
+       "q": 6,
+       "options": [
+        "take",
+        "make",
+        "have",
+        "do"
+       ],
+       "answer": 0,
+       "note": "E3: take a free cup (collocation with the noun)"
+      }
+     ]
+    },
+    {
+     "part": 6,
+     "type": "opencloze",
+     "instructions": "Write ONE word for each space (7–12). These gaps train E1, E2, E4 and E5 patterns directly.",
+     "title": "Sahan's market stall",
+     "paras": [
+      "There {{7}} a busy night market in our town every Friday. My friend Sahan {{8}} selling fruit there with his uncle, and I often help them.",
+      "Sahan is very good {{9}} maths, so he does all the prices. His uncle is good {{10}} customers — he jokes with everybody.",
+      "The market is noisy, and I never know {{11}} to put the boxes when it rains. But the work is never {{12}} — I love every minute of it."
+     ],
+     "items": [
+      {
+       "q": 7,
+       "accept": [
+        "is"
+       ],
+       "note": "E1: existence + singular subject (a busy night market) → there IS"
+      },
+      {
+       "q": 8,
+       "accept": [
+        "is"
+       ],
+       "note": "E2: -ing verb needs its helper → Sahan IS selling"
+      },
+      {
+       "q": 9,
+       "accept": [
+        "at"
+       ],
+       "note": "E4: good AT a subject/skill"
+      },
+      {
+       "q": 10,
+       "accept": [
+        "with"
+       ],
+       "note": "E4: good WITH people (alternative correct pattern)"
+      },
+      {
+       "q": 11,
+       "accept": [
+        "where"
+       ],
+       "note": "E5: know + WHERE to put… (wh- + to-infinitive)"
+      },
+      {
+       "q": 12,
+       "accept": [
+        "boring"
+       ],
+       "note": "E6: the work causes the feeling → -ing form"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "title": "Longer Text Comprehension",
+   "subtitle": "Part 3 style · two articles · 10 questions on detail, opinion and vocabulary in context",
+   "badge": "DRILL · P3 · 10 Q",
+   "isFull": false,
+   "parts": [
+    {
+     "part": 3,
+     "type": "mcq4",
+     "instructions": "Read the text and for each question choose the correct answer (A, B, C or D).",
+     "title": "Should school start later?",
+     "text": [
+      "For most adults, waking up at 6 a.m. is normal. For many teenagers, it feels impossible. Science may explain why: during the teenage years, the body's internal clock moves about two hours later, so teenagers naturally fall asleep — and wake up — later than children or adults.",
+      "Some schools have reacted by moving their start times from 8.00 to 8.45 or even 9.30. In one town that made the change, teachers reported fewer sleepy students in first lessons, and exam results in morning subjects went up by a small but clear amount.",
+      "Not everyone is happy. Parents who drive younger children to two different schools now have difficult timetables. Sports clubs complain that afternoon training gets pushed into the dark. Bus companies say they cannot easily change their schedules, because the same buses serve several schools.",
+      "There is also a simpler argument against change: the world of work starts early. 'Students need to learn to get up,' one employer wrote in a local newspaper. 'University and jobs will not wait for them to feel ready.'",
+      "Supporters answer that adults are not teenagers, and that the purpose of school is learning, not training the body to suffer. The discussion continues — and meanwhile, millions of alarm clocks keep ringing at 6 a.m."
+     ],
+     "items": [
+      {
+       "q": 1,
+       "stem": "According to the science, why do teenagers struggle with early mornings?",
+       "options": [
+        "They go to bed too late because of phones.",
+        "Their body clock naturally runs later.",
+        "They need more sleep than adults.",
+        "They are lazy by nature."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 2,
+       "stem": "What happened in the town that started school later?",
+       "options": [
+        "Exam results rose slightly in morning subjects.",
+        "Fewer students came to school at all.",
+        "Teachers started lessons even earlier.",
+        "Sports results improved a lot."
+       ],
+       "answer": 0
+      },
+      {
+       "q": 3,
+       "stem": "Which is NOT given as a problem with later start times?",
+       "options": [
+        "Difficult family timetables.",
+        "Training in the dark for sports clubs.",
+        "Higher costs for school buses.",
+        "Sleepy students in first lessons."
+       ],
+       "answer": 3
+      },
+      {
+       "q": 4,
+       "stem": "The employer's argument is that",
+       "options": [
+        "teenagers are not ready for university.",
+        "working life starts early and students should get used to it.",
+        "schools should teach students about work.",
+        "alarm clocks are bad for health."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 5,
+       "stem": "What is the writer's final message in the last paragraph?",
+       "options": [
+        "The change has already solved the problem.",
+        "Most schools have now started later.",
+        "The debate is unfinished, and early mornings continue.",
+        "Teenagers should buy better alarm clocks."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "type": "mcq4",
+     "instructions": "Read the text and for each question choose the correct answer (A, B, C or D).",
+     "title": "The 93-year-old app maker",
+     "text": [
+      "Most people who retire take up gardening or walking. Masako Wakamiya, from Japan, took up coding. At the age of 81, she bought her first computer. At 90, she released her first smartphone app. Today, at 93, she gives talks around the world about technology and old age.",
+      "Her app, called Hinadan, is a game based on a traditional Japanese doll festival. Players arrange dolls in the correct order on a series of steps. It has been downloaded more than a hundred thousand times, and it is especially popular with older users — a group most app companies completely ignore.",
+      "Wakamiya learned to code mostly by asking questions in online forums. Younger programmers answered, and she says most were patient and kind. When nobody could explain something simply, she says, that was a sign the technology itself was badly designed.",
+      "Her message to other seniors is direct: 'Find a problem in your daily life and make something to solve it. You don't need to be young to have ideas.' She is now working with students on an app that helps older people find volunteer work in their neighbourhoods.",
+      "Asked whether she will ever stop, she laughs. 'Technology changes every year. If I stop learning, I become old. So no — I will not stop.'"
+     ],
+     "items": [
+      {
+       "q": 6,
+       "stem": "What did Wakamiya do at the age of 90?",
+       "options": [
+        "She bought her first computer.",
+        "She published her first app.",
+        "She started giving international talks.",
+        "She began learning to code."
+       ],
+       "answer": 1
+      },
+      {
+       "q": 7,
+       "stem": "Hinadan is unusual because it",
+       "options": [
+        "was designed mainly for older users.",
+        "is played with real dolls on steps.",
+        "costs a lot of money to download.",
+        "was made by a big app company."
+       ],
+       "answer": 0
+      },
+      {
+       "q": 8,
+       "stem": "How did Wakamiya mainly learn programming?",
+       "options": [
+        "From books written for seniors.",
+        "At a school for older students.",
+        "By asking questions in online forums.",
+        "From her grandchildren."
+       ],
+       "answer": 2
+      },
+      {
+       "q": 9,
+       "stem": "What is her advice to other older people?",
+       "options": [
+        "Solve a real everyday problem with technology.",
+        "Hire young programmers to build your ideas.",
+        "Avoid apps that are badly designed.",
+        "Learn technology while you are still young."
+       ],
+       "answer": 0
+      },
+      {
+       "q": 10,
+       "stem": "By saying 'If I stop learning, I become old', Wakamiya means that",
+       "options": [
+        "learning keeps her feeling young.",
+        "old people cannot use technology.",
+        "she is afraid of getting older.",
+        "technology makes people young."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,729 @@
+{
+  "lastVerified": "2026-12-02",
+  "verifiedFrom": "Automated HTTP check + content spot-check from the build sandbox on this date. Sites that block automated checks but are genuinely live for normal browsers are marked accordingly.",
+  "groups": [
+    {
+      "id": "official-core",
+      "title": "Cambridge English — Official Core Materials",
+      "items": [
+        {
+          "title": "B1 Preliminary for Schools — Preparation Hub (master page)",
+          "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/",
+          "desc": "Cambridge's official preparation page: all sample tests, handbooks, guides and free resources for B1 Preliminary and B1 Preliminary for Schools.",
+          "parts": ["All"],
+          "kind": "page",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "B1 Preliminary for Schools — 2020 Sample Tests ZIP (Reading + Writing + Listening + Speaking + MP3)",
+          "url": "https://www.cambridgeenglish.org/Images/565480-b1-preliminary-schools-2020-sample-tests.zip",
+          "desc": "Complete official sample test in 2020 format, 22 MB. Contains Reading QP, Writing QP, Listening QP, Speaking booklet, answer keys, tapescript and the full Listening MP3.",
+          "parts": ["All"],
+          "kind": "zip",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "B1 Preliminary (adult version) — Sample Papers ZIP (2nd complete test + MP3)",
+          "url": "https://www.cambridgeenglish.org/Images/504344-b1-preliminary-sample-papers.zip",
+          "desc": "A second genuinely distinct official sample test in 2020 format, 24 MB. Reading/Writing/Listening/Speaking papers + distinct Listening MP3.",
+          "parts": ["All"],
+          "kind": "zip",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "B1 Preliminary for Schools — Teacher's Handbook (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/168143-cambridge-english-preliminary-for-schools-teachers-handbook.pdf",
+          "desc": "The full 78-page handbook: exact exam blueprint, assessment scales, sample papers, speaking visuals and interlocutor scripts.",
+          "parts": ["All"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "B1 Preliminary (adult) — Teacher's Handbook (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/168150-b1-preliminary-teachers-handbook.pdf",
+          "desc": "Adult-version handbook with its own full sample papers and assessment material.",
+          "parts": ["All"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "B1 Preliminary Vocabulary List (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
+          "desc": "Official Cambridge vocabulary list for B1 Preliminary and B1 Preliminary for Schools, with topic grouping.",
+          "parts": ["All"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Information for Candidates — B1 Preliminary (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/557771-b1-preliminary-for-schools-information-for-candidates.pdf",
+          "desc": "What the exam day feels like, task by task — written for candidates.",
+          "parts": ["All"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Information for Candidates — B1 Preliminary adult version (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/557770-b1-preliminary-information-for-candidates.pdf",
+          "desc": "Adult-version candidate guide.",
+          "parts": ["All"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Score Conversion Table — practice test marks → Cambridge English Scale (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/210434-converting-practice-test-scores-to-cambridge-english-scale-scores.pdf",
+          "desc": "Turn your mock scores (Reading /32, Listening /25, Writing /40) into scale scores and grades.",
+          "parts": ["All"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Differences between the sample tests and the live exam (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/697471-differences-between-the-sample-tests-and-the-live-exam.pdf",
+          "desc": "What changes on the real exam day.",
+          "parts": ["All"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "official-skills",
+      "title": "Cambridge English — Official Skills Guides & Keys",
+      "items": [
+        {
+          "title": "Writing Checklist for Teachers (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/652769-b1-preliminary-for-schools-writing-checklist-for-teachers.pdf",
+          "desc": "The subscale checklist Cambridge assessors use for Writing (Content / Communicative Achievement / Organisation / Language).",
+          "parts": ["Writing"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Assessing Writing Performance at Level B1 (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/231794-cambridge-english-assessing-writing-performance-at-level-b1.pdf",
+          "desc": "Band-descriptor training with examiner-marked sample scripts.",
+          "parts": ["Writing"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Teacher's Guide to Assessing Speaking (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/735390-b1-preliminary-teacher-guide-assessing-speaking.pdf",
+          "desc": "How the 5 assessment criteria are applied, with band descriptors.",
+          "parts": ["Speaking"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Developing Reading Skills — guide (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/619044-developing-reading-skills-for-b1-preliminary-for-schools-a-guide-for-teachers.pdf",
+          "desc": "Reading strategy training straight from Cambridge.",
+          "parts": ["Reading P1–P6"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Developing Listening Skills — guide (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/617355--teacher-s-guide-to-developing-listening-skills.pdf",
+          "desc": "Listening strategy training straight from Cambridge.",
+          "parts": ["Listening P1–P4"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Self-Access Plan — Listening (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/595603--online-teaching-b1-preliminary-for-schools-listening-self-access-plan.pdf",
+          "desc": "Week-by-week independent listening study plan.",
+          "parts": ["Listening P1–P4"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Self-Access Plan — Reading (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/595604--online-teaching-b1-preliminary-for-schools-reading-self-access-plan.pdf",
+          "desc": "Week-by-week independent reading study plan.",
+          "parts": ["Reading P1–P6"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Self-Access Plan — Speaking (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/595605--online-teaching-b1-preliminary-for-schools-speaking-self-access-plan.pdf",
+          "desc": "Week-by-week independent speaking study plan.",
+          "parts": ["Speaking"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Self-Access Plan — Writing (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/595607--online-teaching-b1-preliminary-for-schools-writing-self-access-plan.pdf",
+          "desc": "Week-by-week independent writing study plan.",
+          "parts": ["Writing"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Schools Listening — Tapescript Sample Test 1 (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/697390-b1-preliminary-for-schools-listening-sample-test-1-tapescript.pdf",
+          "desc": "Official word-for-word tapescript of the Schools sample Listening test.",
+          "parts": ["Listening P1–P4"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Schools Listening — Answer Key (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/697391-b1-preliminary-for-schools-listening-sample-1-answer-key.pdf",
+          "desc": "Official key incl. accepted misspellings for Part 3.",
+          "parts": ["Listening P1–P4"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Schools Reading — Answer Key (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/697392-b1-preliminary-for-schools-reading-sample-test-1-answer-key.pdf",
+          "desc": "Official Reading mark scheme.",
+          "parts": ["Reading P1–P6"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Adult Listening — Tapescript + Key (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/697386-b1-preliminary-listening-sample-test-1-tapescript.pdf",
+          "desc": "Tapescript of the adult-version sample Listening test.",
+          "parts": ["Listening P1–P4"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "official-digital",
+      "title": "Official Digital / Interactive Platforms",
+      "items": [
+        {
+          "title": "Write & Improve — free official writing practice + instant feedback",
+          "url": "https://writeandimprove.com/",
+          "desc": "Cambridge's free tool: write your email/article, get instant CEFR-level feedback. Perfect partner for the Writing Studio.",
+          "parts": ["Writing"],
+          "kind": "tool",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Cambridge English Qualifications Digital — official digital sample tests (Inspera)",
+          "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/",
+          "desc": "Six official digital sample tests run on ceq.inspera.com (linked from the preparation hub): try the real exam-player experience in 2020+ format. Launch them from the hub page in your normal browser.",
+          "parts": ["Reading", "Listening", "All"],
+          "kind": "tool",
+          "paid": false,
+          "status": "verified-hub",
+          "note": "The Inspera player links require a normal browser session; they are published on the official preparation page."
+        },
+        {
+          "title": "Mock Test Toolkit (Cambridge)",
+          "url": "https://cambridge.foleon.com/mock-test-toolkit/mock-test-toolkit/home/",
+          "desc": "Official toolkit for running realistic mock test days.",
+          "parts": ["All"],
+          "kind": "tool",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Test & Train (Cambridge One)",
+          "url": "https://cambridge.org/testandtrain",
+          "desc": "Official Cambridge practice platform. PAID (free trial content available).",
+          "parts": ["All"],
+          "kind": "tool",
+          "paid": true,
+          "status": "listed",
+          "note": "cambridge.org blocks automated checks; the link is Cambridge's official one — open it in your browser."
+        }
+      ]
+    },
+    {
+      "id": "speaking-videos",
+      "title": "Official Speaking Test Videos + Examiner Comments",
+      "items": [
+        {
+          "title": "Speaking test video — Cristina & Andrea",
+          "url": "https://www.youtube.com/watch?v=KDCK-3gsxLY",
+          "desc": "Official Cambridge B1 Preliminary for Schools speaking test. Pair the video with the examiner comments PDF.",
+          "parts": ["Speaking"],
+          "kind": "video",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Examiner comments — Cristina & Andrea (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/710711-b1-preliminary-for-schools-examiner-comments-cristina-and-andrea.pdf",
+          "desc": "Why each candidate received their bands.",
+          "parts": ["Speaking"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Speaking test video — Laura & Claudia",
+          "url": "https://www.youtube.com/watch?v=SKwkmh8qExc",
+          "desc": "Official B1 Preliminary for Schools speaking test.",
+          "parts": ["Speaking"],
+          "kind": "video",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Examiner comments — Laura & Claudia (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/710712-b1-preliminary-for-schools-examiner-comments-laura-and-claudia.pdf",
+          "desc": "Examiner band commentary.",
+          "parts": ["Speaking"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Speaking test video — Yaheli, Fernanda & Lucia (trio)",
+          "url": "https://www.youtube.com/watch?v=1rOZZx6WDjY",
+          "desc": "Official trio-format speaking test (15–17 minutes).",
+          "parts": ["Speaking"],
+          "kind": "video",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Examiner comments — Yaheli, Fernanda & Lucia (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/710713-b1-preliminary-for-schools-examiner-comments-yaheli-fernanda-and-lucia.pdf",
+          "desc": "Examiner band commentary for the trio test.",
+          "parts": ["Speaking"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Speaking test video — Kenza & Mohammed",
+          "url": "https://www.youtube.com/watch?v=sy1w67YT-5U",
+          "desc": "Official B1 Preliminary speaking test.",
+          "parts": ["Speaking"],
+          "kind": "video",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Examiner comments — Kenza & Mohammed (PDF)",
+          "url": "https://www.cambridgeenglish.org/Images/603213-kenza-and-mohammed-b1-preliminary.pdf",
+          "desc": "Examiner band commentary.",
+          "parts": ["Speaking"],
+          "kind": "pdf",
+          "paid": false,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "interactive-reading",
+      "title": "Live-Verified Interactive Reading Practice (Parts 1–6)",
+      "items": [
+        {
+          "title": "Engxam — Reading Part 1 trainer",
+          "url": "https://app.engxam.com/pet/reading/1/",
+          "desc": "Free interactive trainer for Reading Part 1 (signs/notices), 2020 format.",
+          "parts": ["Reading P1"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Reading Part 2 trainer",
+          "url": "https://app.engxam.com/pet/reading/2/",
+          "desc": "Matching people to texts.",
+          "parts": ["Reading P2"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Reading Part 3 trainer",
+          "url": "https://app.engxam.com/pet/reading/3/",
+          "desc": "Longer text + 4-option MCQ.",
+          "parts": ["Reading P3"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Reading Part 4 trainer (gapped text)",
+          "url": "https://app.engxam.com/pet/reading/4/",
+          "desc": "Gapped-text practice — 5 removed sentences from 8 options.",
+          "parts": ["Reading P4"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Reading Part 5 trainer (MC cloze)",
+          "url": "https://app.engxam.com/pet/reading/5/",
+          "desc": "Multiple-choice cloze.",
+          "parts": ["Reading P5"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Reading Part 6 trainer (open cloze)",
+          "url": "https://app.engxam.com/pet/reading/6/",
+          "desc": "Open cloze — one word per gap.",
+          "parts": ["Reading P6"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "EngExam — B1 Preliminary Reading full tests (10 tests, printable + interactive)",
+          "url": "https://engexam.info/b1-preliminary-pet-practice-tests/reading/test-1/",
+          "desc": "Ten full 2020-format Reading tests with per-part pages, vocabulary help and answer keys.",
+          "parts": ["Reading P1–P6"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "ExamEnglish — B1 Preliminary Reading paper practice",
+          "url": "https://www.examenglish.com/PET/PET_reading.html",
+          "desc": "Free Reading practice tests with explanations.",
+          "parts": ["Reading P1–P6"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Test-English — B1 Reading lessons & exercises",
+          "url": "https://test-english.com/b1/reading/",
+          "desc": "Graded B1 reading comprehension exercises with instant marking.",
+          "parts": ["Reading"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Flo-Joe — Preliminary English Test area (free Word Bank + some subscription areas)",
+          "url": "https://www.flo-joe.co.uk/preliminaryenglish/",
+          "desc": "Weekly free practice material for PET/B1. Some areas need a (cheap) subscription — free parts are clearly marked on their site.",
+          "parts": ["Reading", "Writing"],
+          "kind": "interactive",
+          "paid": "partial",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "interactive-listening",
+      "title": "Live-Verified Interactive Listening Practice (Parts 1–4)",
+      "items": [
+        {
+          "title": "Engxam — Listening Part 1 trainer (picture MCQ)",
+          "url": "https://app.engxam.com/pet/listening/1/",
+          "desc": "7 short recordings, 3-option picture MCQ, 2020 format.",
+          "parts": ["Listening P1"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Listening Part 2 trainer (gist MCQ)",
+          "url": "https://app.engxam.com/pet/listening/2/",
+          "desc": "6 short dialogues/situations.",
+          "parts": ["Listening P2"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Listening Part 3 trainer (gap-fill)",
+          "url": "https://app.engxam.com/pet/listening/3/",
+          "desc": "Longer monologue with 1–2-word answers.",
+          "parts": ["Listening P3"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Listening Part 4 trainer (interview MCQ)",
+          "url": "https://app.engxam.com/pet/listening/4/",
+          "desc": "Interview with detailed-understanding questions.",
+          "parts": ["Listening P4"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "EngExam — B1 Preliminary Listening full tests (10 tests, audio + tapescript + key)",
+          "url": "https://engexam.info/b1-preliminary-pet-practice-tests/listening/test-1/",
+          "desc": "Ten full 2020-format Listening tests: audio players, tapescripts and answer keys on the same page.",
+          "parts": ["Listening P1–P4"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "ExamEnglish — B1 Preliminary Listening paper practice",
+          "url": "https://www.examenglish.com/PET/PET_listening.html",
+          "desc": "Free Listening practice with audio.",
+          "parts": ["Listening P1–P4"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Test-English — B1 Listening exercises",
+          "url": "https://test-english.com/b1/listening/",
+          "desc": "Graded B1 listening exercises with audio and instant marking.",
+          "parts": ["Listening"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Breakout English — B1 Preliminary Listening Part 3 distractors exercise",
+          "url": "https://breakoutenglish.com/b1/b1-preliminary-listening-part-3-distractors/",
+          "desc": "Targeted Part 3 training (the gap-fill part) — spotting distractors.",
+          "parts": ["Listening P3"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "interactive-speaking",
+      "title": "Live-Verified Speaking & Writing Practice",
+      "items": [
+        {
+          "title": "Breakout English — pictures to describe (Speaking Part 2)",
+          "url": "https://breakoutenglish.com/preliminary/pictures-to-describe/",
+          "desc": "Photo prompts in the official Part 2 style.",
+          "parts": ["Speaking P2"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Breakout English — Speaking Part 1 chat cards",
+          "url": "https://breakoutenglish.com/preliminary/cambridge-speaking-part-1-chat-cards/",
+          "desc": "Interview-style question cards.",
+          "parts": ["Speaking P1"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Breakout English — B1 Writing sample tests",
+          "url": "https://breakoutenglish.com/b1/preliminary-writing-sample-tests/",
+          "desc": "Writing tasks in the official format with sample answers.",
+          "parts": ["Writing"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Engxam — Speaking trainer",
+          "url": "https://app.engxam.com/pet/speaking/",
+          "desc": "Speaking practice material in 2020 format.",
+          "parts": ["Speaking"],
+          "kind": "interactive",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "ExamEnglish — B1 Preliminary Speaking paper page",
+          "url": "https://www.examenglish.com/PET/PET_speaking.html",
+          "desc": "Part-by-part speaking explanation with tips.",
+          "parts": ["Speaking"],
+          "kind": "page",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "ExamEnglish — B1 Preliminary for Schools overview",
+          "url": "https://www.examenglish.com/PET/PET_for_schools.html",
+          "desc": "Format overview for the for-Schools variant.",
+          "parts": ["All"],
+          "kind": "page",
+          "paid": false,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "globalelt",
+      "title": "Global ELT — Official Publisher Resources",
+      "items": [
+        {
+          "title": "Global ELT — official site",
+          "url": "https://www.globalelt.co.uk/",
+          "desc": "Publisher of Simply B1, Succeed in B1 and Smart Skills B1 series. NOTE: the site uses an anti-bot wall; open it in your normal browser.",
+          "parts": ["All"],
+          "kind": "page",
+          "paid": false,
+          "status": "browser-only",
+          "note": "Automated checks from this build sandbox were blocked by the site's verification wall; the domain is live."
+        },
+        {
+          "title": "Global ELT — B1 Preliminary DOWNLOADS page",
+          "url": "https://www.globalelt.co.uk/B1-Preliminary-DOWNLOADS.html",
+          "desc": "The publisher's own free downloads for B1 Preliminary: self-study guides in PDF and audio links for the Simply / Succeed series.",
+          "parts": ["All"],
+          "kind": "page",
+          "paid": false,
+          "status": "browser-only",
+          "note": "Same anti-bot wall — open in your browser."
+        },
+        {
+          "title": "Global ELT Digital — Simply B1 Preliminary for Schools course page",
+          "url": "https://globalelt.digital/courses/simply-b1-preliminary-for-schools-8-practice-tests",
+          "desc": "The publisher's digital course platform page for Simply B1 Preliminary for Schools — 8 Practice Tests (Revised 2020).",
+          "parts": ["All"],
+          "kind": "page",
+          "paid": "partial",
+          "status": "verified"
+        },
+        {
+          "title": "Global ELT — official YouTube audio playlist: PET2020 Simply PET 8 Practice Tests",
+          "url": "https://www.youtube.com/playlist?list=PLmUoxsvMDjMRompzvNKebq4-ZcgCQFku7",
+          "desc": "The publisher's official free Listening audio for the Simply B1 series (per-test, per-part videos) — use it with your own copy of the book.",
+          "parts": ["Listening P1–P4"],
+          "kind": "audio",
+          "paid": false,
+          "status": "verified"
+        },
+        {
+          "title": "Global ELT — SoundCloud: Succeed in B1 Preliminary, 8 Listening Practice Tests",
+          "url": "https://soundcloud.com/globalelt/sets/succeed-in-b1-preliminary-8-listening-practice-tests",
+          "desc": "The publisher's official free audio playlist for the Succeed in B1 series.",
+          "parts": ["Listening P1–P4"],
+          "kind": "audio",
+          "paid": false,
+          "status": "browser-only",
+          "note": "SoundCloud blocks automated checks; the playlist is confirmed via search results."
+        },
+        {
+          "title": "Succeed in Cambridge English B1 Preliminary — 8 Practice Tests (Self-Study Edition)",
+          "url": "https://www.amazon.com/Succeed-Cambridge-English-Preliminary-Self-Study/dp/1781646554",
+          "desc": "Global ELT, ISBN 9781781646557. Revised-2020 format, self-study edition with answers. Buy/preview link (PAID).",
+          "parts": ["All"],
+          "kind": "book",
+          "paid": true,
+          "status": "verified"
+        },
+        {
+          "title": "Global ELT — Succeed in Cambridge English B1 Preliminary (product page)",
+          "url": "https://www.globalelt.co.uk/succeed-in-cambridge-english-preliminary-pet-8-practice-tests-student-s-book-620.html",
+          "desc": "Publisher's own product page with the official free audio/downloads links.",
+          "parts": ["All"],
+          "kind": "book",
+          "paid": true,
+          "status": "browser-only"
+        }
+      ]
+    },
+    {
+      "id": "books-legal",
+      "title": "Books & Audio — Legal Routes",
+      "items": [
+        {
+          "title": "Cambridge University Press exam catalog (Trainer, Compact, Complete, Exam Booster)",
+          "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts",
+          "desc": "The official Cambridge catalogue of B1 Preliminary preparation books: Preliminary for Schools Trainer 1–2, Compact, Complete, Exam Booster. Each has official publisher audio/downloads.",
+          "parts": ["All"],
+          "kind": "book",
+          "paid": true,
+          "status": "browser-only",
+          "note": "cambridge.org blocks automated checks; the link is Cambridge's official catalogue URL."
+        },
+        {
+          "title": "Official free alternative to commercial books: Cambridge sample tests + this hub",
+          "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/",
+          "desc": "Everything in this app's Vault already gives you two complete official tests + 10 engexam tests + all engxam part trainers for free. Libraries and second-hand copies are the budget-friendly legal route for commercial books.",
+          "parts": ["All"],
+          "kind": "page",
+          "paid": false,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "blocked-excluded",
+      "title": "Blocked / Excluded (documented transparently)",
+      "items": [
+        {
+          "title": "l.ead.me/bb5iKD — Global ELT short link",
+          "url": "https://l.ead.me/bb5iKD",
+          "desc": "EXCLUDED from live verification: the l.ead.me CDN (CloudFront) refuses requests from this build sandbox ('request could not be satisfied' — region/IP block). These are Global ELT marketing short links used in their YouTube descriptions; they will resolve in your normal browser, but they could NOT be live-verified here, so they are not part of the app's verified card list.",
+          "parts": [],
+          "kind": "link",
+          "paid": false,
+          "status": "blocked-from-sandbox"
+        },
+        {
+          "title": "l.ead.me/bb5iJt — Global ELT short link",
+          "url": "http://l.ead.me/bb5iJt",
+          "desc": "Same CloudFront block as above.",
+          "parts": [],
+          "kind": "link",
+          "paid": false,
+          "status": "blocked-from-sandbox"
+        },
+        {
+          "title": "l.ead.me/bb5iKb — Global ELT short link",
+          "url": "http://l.ead.me/bb5iKb",
+          "desc": "Same CloudFront block as above.",
+          "parts": [],
+          "kind": "link",
+          "paid": false,
+          "status": "blocked-from-sandbox"
+        },
+        {
+          "title": "l.ead.me/bb5iKv — Global ELT short link",
+          "url": "http://l.ead.me/bb5iKv",
+          "desc": "Same CloudFront block as above.",
+          "parts": [],
+          "kind": "link",
+          "paid": false,
+          "status": "blocked-from-sandbox"
+        },
+        {
+          "title": "FMHY / pirated-book directories",
+          "url": "",
+          "desc": "DECLINED BY DESIGN: this public repository does not link to pirate-library indexes for commercial books (Simply/Succeed/Smart Skills, Cambridge Trainer etc.). Links to pirated content would put the repo and your account at DMCA risk. The app instead links the publishers' own free audio/download pages and legal purchase/library routes. See README.md.",
+          "parts": [],
+          "kind": "policy",
+          "paid": false,
+          "status": "excluded-by-policy"
+        }
+      ]
+    }
+  ]
+}

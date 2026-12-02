@@ -1,0 +1,208 @@
+{
+ "officialFrame": {
+  "part1Phase1": [
+   "Good morning / afternoon / evening. Can I have your mark sheets, please?",
+   "I'm ……… and this is ………, who is just going to listen to us.",
+   "(To A) What's your name? Where do you live? Thank you.",
+   "(To B) And what's your name? Where do you live? Thank you.",
+   "(To B, then A) Do you work or are you a student? What do you do / study? Thank you."
+  ],
+  "part1Phase2Examples": [
+   "How do you get to work / school / university every day?",
+   "Do you usually travel by car? (Why? / Why not?)",
+   "What did you do yesterday evening / last weekend?",
+   "Do you think that English will be useful for you in the future? (Why? / Why not?)",
+   "Tell us about the people you live with."
+  ],
+  "part2Frame": "Now I'd like each of you to talk on your own about something. I'm going to give each of you a photograph and I'd like you to talk about it. Here is your photograph. It shows {scene} You just listen. Please tell us what you can see in the photograph. (about 1 minute) Thank you. Can I have the booklet, please?",
+  "part3Frame": "Now, in this part of the test you're going to talk about something together for about two minutes. I'm going to describe a situation to you. {situation} Here are some ideas. {task} All right? Now, talk together.",
+  "part4Frame": "Thank you. (Can I have the booklet, please?) Now, in this part of the test you're going to talk on your own about something. Answer the questions about the topic.",
+  "backupPrompts": [
+   "Talk about the people / the person.",
+   "Talk about the place.",
+   "Talk about other things in the photograph."
+  ]
+ },
+ "part2Structure": [
+  {
+   "step": "People",
+   "say": "In the photograph I can see two young people… The girl on the left is wearing a blue T-shirt…"
+  },
+  {
+   "step": "Actions",
+   "say": "They're sitting at a table and using a laptop. One person is smiling…"
+  },
+  {
+   "step": "Place",
+   "say": "It looks like a classroom, and outside the window the weather looks warm."
+  },
+  {
+   "step": "Other things",
+   "say": "On the table there are some books and two cups of coffee…"
+  },
+  {
+   "step": "Feelings (1 sentence)",
+   "say": "They seem relaxed and interested — maybe they're enjoying the lesson."
+  }
+ ],
+ "rounds": [
+  {
+   "id": "s1",
+   "topic": "Free time — a day at the beach",
+   "photo": "assets/visuals/s1-photo.svg",
+   "photoScene": "It shows people spending a day at the beach.",
+   "part3": {
+    "visual": "assets/visuals/s1-map.svg",
+    "situation": "Two friends have a free Saturday afternoon together.",
+    "task": "Talk together about the different activities they could do, and say which one they would both enjoy most."
+   },
+   "part4Questions": [
+    "What do you usually do in your free time? (Why?)",
+    "Do you prefer spending your free time alone or with friends? (Why?)",
+    "Is it important to try new hobbies? (Why? / Why not?)",
+    "Do you think people today have enough free time? (Why? / Why not?)"
+   ]
+  },
+  {
+   "id": "s2",
+   "topic": "Shopping — the market",
+   "photo": "assets/visuals/s2-photo.svg",
+   "photoScene": "It shows people shopping at an outdoor market.",
+   "part3": {
+    "visual": "assets/visuals/s2-map.svg",
+    "situation": "A group of students is organising a picnic for the end of term.",
+    "task": "Talk together about the different things they could buy and prepare, and say which food the group would enjoy most."
+   },
+   "part4Questions": [
+    "Do you enjoy shopping for food? (Why? / Why not?)",
+    "Is it better to cook at home or eat out? (Why?)",
+    "Do you think it's important to eat healthy food? (Why? / Why not?)",
+    "Where do you like going shopping with your friends? (Why?)"
+   ]
+  },
+  {
+   "id": "s3",
+   "topic": "Education — studying",
+   "photo": "assets/visuals/s3-photo.svg",
+   "photoScene": "It shows students studying in a library.",
+   "part3": {
+    "visual": "assets/visuals/s3-map.svg",
+    "situation": "Your school wants to start one new club for students.",
+    "task": "Talk together about the different clubs the school could start, and say which two would be the most popular."
+   },
+   "part4Questions": [
+    "Do you prefer studying alone or with classmates? (Why?)",
+    "Which school subject do you find the most difficult? (Why?)",
+    "Is it a good idea to listen to music while studying? (Why? / Why not?)",
+    "How will you use English in the future?"
+   ]
+  },
+  {
+   "id": "s4",
+   "topic": "Health — keeping fit",
+   "photo": "assets/visuals/s4-photo.svg",
+   "photoScene": "It shows people keeping fit in a park.",
+   "part3": {
+    "visual": "assets/visuals/s4-map.svg",
+    "situation": "A friend wants to get fitter but doesn't enjoy sport.",
+    "task": "Talk together about the different activities your friend could try, and say which would be the easiest to start."
+   },
+   "part4Questions": [
+    "What do you do to keep healthy? (Why?)",
+    "Do you prefer exercising inside or outside? (Why?)",
+    "Is it difficult to find time for exercise? (Why? / Why not?)",
+    "Do you think schools should have more sport lessons? (Why? / Why not?)"
+   ]
+  },
+  {
+   "id": "s5",
+   "topic": "Travel — the journey",
+   "photo": "assets/visuals/s5-photo.svg",
+   "photoScene": "It shows travellers waiting on a train platform.",
+   "part3": {
+    "visual": "assets/visuals/s5-map.svg",
+    "situation": "Two friends are planning a day trip to the capital city.",
+    "task": "Talk together about the best ways to travel there, and say which one you would choose."
+   },
+   "part4Questions": [
+    "Do you enjoy travelling by train? (Why? / Why not?)",
+    "What's the best way to travel in your town? (Why?)",
+    "Is it better to travel alone or with friends? (Why?)",
+    "Tell us about a trip you remember well."
+   ]
+  },
+  {
+   "id": "s6",
+   "topic": "Family — a celebration",
+   "photo": "assets/visuals/s6-photo.svg",
+   "photoScene": "It shows people at a family birthday party.",
+   "part3": {
+    "visual": "assets/visuals/s6-map.svg",
+    "situation": "You are planning a surprise party for your best friend's birthday.",
+    "task": "Talk together about the different things to organise, and decide on the two most important."
+   },
+   "part4Questions": [
+    "How do you usually celebrate your birthday? (Why?)",
+    "Do you prefer big parties or small family meals? (Why?)",
+    "Is it difficult to choose presents for people? (Why? / Why not?)",
+    "Which is more important: family or friends? (Why?)"
+   ]
+  },
+  {
+   "id": "s7",
+   "topic": "Weather — a rainy day",
+   "photo": "assets/visuals/s7-photo.svg",
+   "photoScene": "It shows people walking in the rain in a town street.",
+   "part3": {
+    "visual": "assets/visuals/s7-map.svg",
+    "situation": "It is raining, and two friends planned to spend the day outside.",
+    "task": "Talk together about what they could do instead, and say which idea is the best."
+   },
+   "part4Questions": [
+    "What kind of weather do you like best? (Why?)",
+    "Does the weather change your mood? (Why? / Why not?)",
+    "What do you do when it rains for days? (Why?)",
+    "Is the weather in your country changing? (How?)"
+   ]
+  },
+  {
+   "id": "s8",
+   "topic": "Entertainment — live music",
+   "photo": "assets/visuals/s8-photo.svg",
+   "photoScene": "It shows people enjoying a concert in a park.",
+   "part3": {
+    "visual": "assets/visuals/s8-map.svg",
+    "situation": "Your class has been given tickets for one evening event.",
+    "task": "Talk together about the different events in the pictures, and say which one the class should choose."
+   },
+   "part4Questions": [
+    "Do you enjoy live music? (Why? / Why not?)",
+    "Would you like to perform on a stage one day? (Why? / Why not?)",
+    "Is listening to music a good way to relax? (Why?)",
+    "Do you prefer watching films at the cinema or at home? (Why?)"
+   ]
+  }
+ ],
+ "officialVideos": [
+  {
+   "title": "Cristina & Andrea (pair)",
+   "video": "https://www.youtube.com/watch?v=KDCK-3gsxLY",
+   "comments": "https://www.cambridgeenglish.org/Images/710711-b1-preliminary-for-schools-examiner-comments-cristina-and-andrea.pdf"
+  },
+  {
+   "title": "Laura & Claudia (pair)",
+   "video": "https://www.youtube.com/watch?v=SKwkmh8qExc",
+   "comments": "https://www.cambridgeenglish.org/Images/710712-b1-preliminary-for-schools-examiner-comments-laura-and-claudia.pdf"
+  },
+  {
+   "title": "Yaheli, Fernanda & Lucia (trio)",
+   "video": "https://www.youtube.com/watch?v=1rOZZx6WDjY",
+   "comments": "https://www.cambridgeenglish.org/Images/710713-b1-preliminary-for-schools-examiner-comments-yaheli-fernanda-and-lucia.pdf"
+  },
+  {
+   "title": "Kenza & Mohammed (pair)",
+   "video": "https://www.youtube.com/watch?v=sy1w67YT-5U",
+   "comments": "https://www.cambridgeenglish.org/Images/603213-kenza-and-mohammed-b1-preliminary.pdf"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+  "exam": {
+    "name": "Cambridge English: B1 Preliminary for Schools",
+    "format": "2020 revised format onwards",
+    "scale": "Cambridge English Scale 140–159 = Pass at B1 (Grade B/C); 160–170 = Grade A (certificate shows B2); 120–139 = A2 level"
+  },
+  "papers": [
+    {
+      "id": "reading",
+      "paper": "Reading",
+      "minutes": 45,
+      "parts": 6,
+      "questions": 32,
+      "note": "NO extra transfer time — answers go straight on the answer sheet.",
+      "detail": [
+        { "part": 1, "qs": 5, "type": "3-option MCQ", "task": "5 short signs / messages / notices" },
+        { "part": 2, "qs": 5, "type": "Matching", "task": "Match 5 people's descriptions to 8 short texts (A–H)" },
+        { "part": 3, "qs": 5, "type": "4-option MCQ", "task": "Longer text with 5 questions" },
+        { "part": 4, "qs": 5, "type": "Gapped text", "task": "5 removed sentences chosen from 8 (A–H)" },
+        { "part": 5, "qs": 6, "type": "4-option MCQ cloze", "task": "Multiple-choice cloze" },
+        { "part": 6, "qs": 6, "type": "Open cloze", "task": "Write ONE word per gap" }
+      ]
+    },
+    {
+      "id": "writing",
+      "paper": "Writing",
+      "minutes": 45,
+      "parts": 2,
+      "questions": 2,
+      "note": "About 100 words per part.",
+      "detail": [
+        { "part": 1, "qs": 1, "type": "Compulsory email", "task": "Reply to a friend's email covering ALL 4 notes (20 marks)" },
+        { "part": 2, "qs": 1, "type": "Choice: Article OR Story", "task": "Choice task (20 marks)" }
+      ],
+      "subscales": [
+        { "name": "Content", "desc": "Did you cover ALL the required content points?" },
+        { "name": "Communicative Achievement", "desc": "Right register, tone and format for the reader" },
+        { "name": "Organisation", "desc": "Clear paragraphs, linking words, logical flow" },
+        { "name": "Language", "desc": "Range and accuracy of vocabulary and grammar" }
+      ]
+    },
+    {
+      "id": "listening",
+      "paper": "Listening",
+      "minutes": 30,
+      "transfer": 6,
+      "parts": 4,
+      "questions": 25,
+      "note": "About 30 minutes + 6 minutes transfer time. ALL audio is played TWICE.",
+      "detail": [
+        { "part": 1, "qs": 7, "type": "3-option picture MCQ", "task": "7 short recordings" },
+        { "part": 2, "qs": 6, "type": "3-option MCQ", "task": "6 short dialogues/situations — gist" },
+        { "part": 3, "qs": 6, "type": "Gap-fill", "task": "Longer monologue — write 1–2 words / a number / date / time" },
+        { "part": 4, "qs": 6, "type": "3-option MCQ", "task": "Interview — detailed understanding and opinions" }
+      ]
+    },
+    {
+      "id": "speaking",
+      "paper": "Speaking",
+      "minutes": 12,
+      "parts": 4,
+      "questions": 0,
+      "note": "10–12 minutes per pair (15–17 minutes per trio). 25% of total.",
+      "detail": [
+        { "part": 1, "time": "2–3 min", "task": "Interview — factual/personal questions" },
+        { "part": 2, "time": "2–3 min (~1 min each)", "task": "Individual colour photograph long turn; listener stays silent" },
+        { "part": 3, "time": "2–3 min", "task": "Collaborative discussion around a visual mind-map" },
+        { "part": 4, "time": "3 min", "task": "Extended discussion related to the Part 3 topic" }
+      ],
+      "backupPrompts": [
+        "Talk about the people / the person.",
+        "Talk about the place.",
+        "Talk about other things in the photograph."
+      ],
+      "criteria": ["Grammar and Vocabulary", "Discourse Management", "Pronunciation", "Interactive Communication", "Global Achievement (interlocutor)"]
+    }
+  ],
+  "readingCheckpoints": {
+    "totalMinutes": 45,
+    "bufferMinutes": 3,
+    "checkpoints": [
+      { "atMin": 4, "label": "Part 1 done (5 Qs)", "expected": "1–5" },
+      { "atMin": 11, "label": "Part 2 done (5 Qs)", "expected": "6–10" },
+      { "atMin": 19, "label": "Part 3 done (5 Qs)", "expected": "11–15" },
+      { "atMin": 25, "label": "Part 4 done (5 Qs)", "expected": "16–20" },
+      { "atMin": 31, "label": "Part 5 done (6 Qs)", "expected": "21–26" },
+      { "atMin": 39, "label": "Part 6 done (6 Qs)", "expected": "27–32" }
+    ],
+    "paceNote": "04 / 11 / 19 / 25 / 31 / 39 minutes — if you are behind at a checkpoint, the next one is your catch-up target. 39–45 leaves a 3-minute check buffer plus 3 spare."
+  },
+  "e6matrix": [
+    {
+      "code": "E1",
+      "title": "there has / there have → there is / there are",
+      "detect": "there has / there have / there had + noun; it has + place",
+      "fix": "Existence always uses BE: there is (one thing), there are (many), there was / there were (past), there will be (future). 'There has been an accident' is correct ONLY as present perfect + participle.",
+      "examples": [
+        { "bad": "In my village there has a big lake.", "good": "In my village there is a big lake." },
+        { "bad": "There have many shops near my house.", "good": "There are many shops near my house." },
+        { "bad": "There had a festival last year.", "good": "There was a festival last year." }
+      ]
+    },
+    {
+      "code": "E2",
+      "title": "Missing auxiliary be — 'he playing' → 'he is playing'",
+      "detect": "Subject + -ing verb or past participle with no am/is/are/was/were/have",
+      "fix": "An -ing verb is never a complete verb. Bring its helper: I am trying, he is playing, they were working, the road was repaired.",
+      "examples": [
+        { "bad": "My brother working in Dubai.", "good": "My brother is working in Dubai." },
+        { "bad": "I trying to improve my English.", "good": "I am trying to improve my English." },
+        { "bad": "What you doing?", "good": "What are you doing?" }
+      ]
+    },
+    {
+      "code": "E3",
+      "title": "Overusing get / got / take — 'I got mistakes' → 'I made mistakes'",
+      "detect": "got/getting/take used as all-purpose verbs: got mistakes, I'm got tired, got a shower, got a photo",
+      "fix": "The NOUN chooses the verb: make a mistake / a decision / friends · have lunch / a party / a rest · take a photo / a bus / an exam · do homework / the shopping. 'I'm got' is always wrong.",
+      "examples": [
+        { "bad": "I got so many mistakes in the last exam.", "good": "I made so many mistakes in the last exam." },
+        { "bad": "I'm got tired after the run.", "good": "I got tired after the run. / I'm tired." },
+        { "bad": "I got a shower and got my breakfast.", "good": "I had a shower and had my breakfast." }
+      ]
+    },
+    {
+      "code": "E4",
+      "title": "Preposition stacking / confusion — 'ask about from me' → 'ask me'",
+      "detect": "Two prepositions in a row; wrong preposition after a verb; preposition where none belongs",
+      "fix": "One verb, one fixed pattern: ask me (for something) · speak English / speak in English · married to · good at · discuss the plan (no 'about') · answer the question (no 'to') · explain it to me · go home (no 'to') · arrive at / in (never 'to') · depend on.",
+      "examples": [
+        { "bad": "My friend asked about from me your number.", "good": "My friend asked me for your number." },
+        { "bad": "We speak with English at home.", "good": "We speak English at home." },
+        { "bad": "Please explain me the rules.", "good": "Please explain the rules to me." }
+      ]
+    },
+    {
+      "code": "E5",
+      "title": "Indirect question word order — 'how can I tell' → 'how I can tell'",
+      "detect": "Question word + inverted order inside a know/wonder/tell-me clause; 'What means this word?'",
+      "fix": "After know / wonder / could you tell me, go back to STATEMENT order: subject before verb, no do/does/did. Shorter alternative: 'how to say it', 'what to do'.",
+      "examples": [
+        { "bad": "I don't know how can I tell her.", "good": "I don't know how I can tell her. / how to tell her." },
+        { "bad": "Do you know where is the bank?", "good": "Do you know where the bank is?" },
+        { "bad": "What means this word?", "good": "What does this word mean?" }
+      ]
+    },
+    {
+      "code": "E6",
+      "title": "Adjective vs noun / -ed vs -ing — 'confidence person' → 'confident person'",
+      "detect": "Noun used as modifier (confidence person, importance decision); -ing/-ing participles swapped (I am boring)",
+      "fix": "Before a noun use the ADJECTIVE: confident, important, successful, dangerous, healthy, beautiful. For feelings: -ed = how you feel, -ing = what causes the feeling.",
+      "examples": [
+        { "bad": "He is a confidence person.", "good": "He is a confident person." },
+        { "bad": "I am boring in this class.", "good": "I am bored in this class." },
+        { "bad": "The lesson was very confused.", "good": "The lesson was very confusing." }
+      ]
+    }
+  ],
+  "officialTests": [
+    {
+      "id": "schools1",
+      "title": "B1 Preliminary for Schools — Official Sample Test 1 (2020 format)",
+      "source": "cambridgeenglish.org 565480 sample-tests ZIP",
+      "urls": {
+        "readingQP": "https://www.cambridgeenglish.org/Images/565480-b1-preliminary-schools-2020-sample-tests.zip",
+        "listeningQP": "https://www.cambridgeenglish.org/Images/565480-b1-preliminary-schools-2020-sample-tests.zip",
+        "answerKey": "https://www.cambridgeenglish.org/Images/697392-b1-preliminary-for-schools-reading-sample-test-1-answer-key.pdf"
+      },
+      "readingKey": {
+        "1": "C", "2": "A", "3": "B", "4": "A", "5": "C",
+        "6": "D", "7": "A", "8": "E", "9": "H", "10": "C",
+        "11": "B", "12": "A", "13": "D", "14": "C", "15": "B",
+        "16": "D", "17": "H", "18": "A", "19": "C", "20": "F",
+        "21": "A", "22": "C", "23": "B", "24": "A", "25": "D", "26": "B",
+        "27": ["most"], "28": ["if", "when"], "29": ["from"], "30": ["what"], "31": ["or"], "32": ["was"]
+      },
+      "listeningKey": {
+        "1": "A", "2": "B", "3": "C", "4": "C", "5": "C", "6": "A", "7": "C",
+        "8": "B", "9": "A", "10": "C", "11": "C", "12": "B", "13": "C",
+        "14": ["radio"], "15": ["newspaper", "newspapers", "paper", "papers", "news paper"],
+        "16": ["jacket", "jackets"], "17": ["people"], "18": ["business", "busines", "bussines", "bussiness"],
+        "19": ["producer"],
+        "20": "A", "21": "A", "22": "C", "23": "B", "24": "C", "25": "B"
+      }
+    },
+    {
+      "id": "adult1",
+      "title": "B1 Preliminary (adult) — Official Sample Papers (2020 format)",
+      "source": "cambridgeenglish.org 504344 sample-papers ZIP",
+      "urls": {
+        "readingQP": "https://www.cambridgeenglish.org/Images/504344-b1-preliminary-sample-papers.zip",
+        "listeningQP": "https://www.cambridgeenglish.org/Images/504344-b1-preliminary-sample-papers.zip",
+        "answerKey": "https://www.cambridgeenglish.org/Images/697388-b1-preliminary-reading-sample-test-1-answer-key.pdf"
+      },
+      "readingKey": {
+        "1": "A", "2": "C", "3": "C", "4": "B", "5": "A",
+        "6": "F", "7": "G", "8": "B", "9": "C", "10": "H",
+        "11": "C", "12": "C", "13": "D", "14": "A", "15": "B",
+        "16": "G", "17": "E", "18": "F", "19": "B", "20": "D",
+        "21": "C", "22": "A", "23": "B", "24": "A", "25": "C", "26": "D",
+        "27": ["every", "each"], "28": ["if"], "29": ["to"], "30": ["so"], "31": ["of"], "32": ["your"]
+      },
+      "listeningKey": {
+        "1": "B", "2": "B", "3": "A", "4": "C", "5": "B", "6": "B", "7": "C",
+        "8": "A", "9": "B", "10": "C", "11": "A", "12": "A", "13": "A",
+        "14": ["waterfall", "waterfalls", "fantastic waterfall", "waterfal"], "15": ["shark", "sharks"],
+        "16": ["horse", "a horse", "her horse"], "17": ["musical", "musical show", "musical play", "show", "play"],
+        "18": ["sugar", "suger"], "19": ["ring", "rings", "some rings"],
+        "20": "C", "21": "A", "22": "B", "23": "A", "24": "A", "25": "C"
+      }
+    }
+  ],
+  "audioDedup": {
+    "schoolsZipAudio": "Preliminary for Schools PB Sample Test.mp3 (2248.8s)",
+    "adultZipAudio": "b1-preliminary-2022-listening-test-audio.mp3 (2200.1s)",
+    "handbookAudio": "709695 handbook audio (2252.2s)",
+    "finding": "All three MP3 files have unique SHA-256 hashes. The handbook audio (709695) is a near-identical duplicate of the Schools sample ZIP audio (same test, ~3s encode difference) — keep only the ZIP version. The adult ZIP audio is a genuinely distinct second test."
+  },
+  "writingGuidance": {
+    "wordZone": [85, 115],
+    "part1Minutes": 22,
+    "part2Minutes": 23,
+    "part1Checklist": [
+      "Greeting + friendly opening line",
+      "ALL FOUR notes from the input email answered",
+      "Every note developed with a reason or detail",
+      "Sign-off appropriate for a friend (Best wishes, Write soon…)"
+    ],
+    "examTips": [
+      "Part 1: the 4 notes are the Content marks — missing ONE note caps your Content band.",
+      "Aim for 85–115 words per task: under ~80 limits range; over ~120 risks new errors.",
+      "Paragraph the email: reply → note 1+2 → note 3+4 → closing line.",
+      "Re-read for YOUR top error patterns (E1–E6) in the last 2 minutes."
+    ]
+  }
+}
